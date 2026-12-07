@@ -4,7 +4,7 @@ Website peta karier untuk mahasiswa S1 Teknik Informatika ITS. Sistem menyimpulk
 
 Proyek ini disusun untuk memenuhi Final Project mata kuliah Rekayasa Sistem Berbasis Pengetahuan (EF234505), Departemen Teknik Informatika, Institut Teknologi Sepuluh Nopember.
 
-**Demo:** (isi dengan tautan setelah deploy)
+**Demo:** [careerpathadvisor.naulita.workers.dev](https://careerpathadvisor.naulita.workers.dev/)
 
 ## Fitur
 
@@ -55,15 +55,7 @@ Hasil pengujian: 25 test case dengan ground truth manual seluruhnya lulus, dan a
 
 ## Cara membuka
 
-Tidak perlu instalasi. Buka `index.html` di peramban. Koneksi internet dibutuhkan untuk memuat font Google Fonts, dan ada font cadangan bila offline.
-
-Untuk menjalankan lewat server lokal:
-
-```bash
-python -m http.server 8000
-```
-
-Lalu buka http://localhost:8000.
+Tidak perlu instalasi. Buka tautan demo di bagian atas melalui peramban. Koneksi internet dibutuhkan untuk memuat font Google Fonts, dan ada font cadangan bila offline.
 
 ## Akun demo
 
@@ -99,7 +91,7 @@ Folder `data/` berfungsi sebagai arsip. Situs tidak membacanya saat dibuka karen
 
 ## Deploy
 
-Situs bersifat statis sehingga dapat dipublikasikan di Cloudflare Pages atau GitHub Pages. Pada Cloudflare Pages, kosongkan build command dan isi build output directory dengan `/`.
+Situs bersifat statis dan dipublikasikan di Cloudflare Workers, tersedia di [careerpathadvisor.naulita.workers.dev](https://careerpathadvisor.naulita.workers.dev/).
 
 ## Batasan
 
