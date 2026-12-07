@@ -1,0 +1,4630 @@
+{
+ "keterangan": "15 mahasiswa dummy (fiktif) dari S1 Teknik Informatika (TI), S1 Rekayasa Perangkat Lunak (RPL), dan S1 Rekayasa Kecerdasan Artifisial (RKA) ITS. Kondisi per Semester Gasal 2026/2027; riwayat berisi semester yang sudah selesai. Semester genap = pernah cuti 1 semester; semester 9 = melewati masa studi normal. Nilai null = mata kuliah sudah ditempuh tetapi nilai belum diinput. padanan_kb = id mata kuliah setara di knowledge base (kurikulum TI); kosong = tidak ada padanan.",
+ "sumber_kurikulum": {
+  "TI": "Module Handbook Bachelor of Informatics Program ITS (Kurikulum 2023-2028)",
+  "RPL": "Dokumen Kurikulum Program Studi S1 Rekayasa Perangkat Lunak ITS 2023, Tabel 8.1-8.8",
+  "RKA": "Dokumen Kurikulum 2023-2028 Prodi Sarjana Rekayasa Kecerdasan Artifisial (Revisi 1), Tabel 8.1-8.8"
+ },
+ "batas_lulus": 56.0,
+ "mahasiswa": {
+  "D01": {
+   "nama": "Aulia Rahma",
+   "prodi": "TI",
+   "angkatan": 2025,
+   "semester_sekarang": 3,
+   "target_profesi": "P_DataScientist",
+   "target_profesi_nama": "Data Scientist",
+   "keterangan": "Mahasiswa baru berprestasi; baru menyelesaikan 2 semester",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "EF234101",
+     "nama": "Dasar Pemrograman",
+     "sks": 4,
+     "nilai": 87,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234102",
+     "nama": "Sistem Digital",
+     "sks": 3,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_SistemDigital"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234103",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234104",
+     "nama": "Sistem Basis Data",
+     "sks": 4,
+     "nilai": 94,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234201",
+     "nama": "Struktur Data",
+     "sks": 4,
+     "nilai": 93,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234202",
+     "nama": "Sistem Operasi",
+     "sks": 4,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_SistemOperasi"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234203",
+     "nama": "Organisasi Komputer",
+     "sks": 3,
+     "nilai": 92,
+     "padanan_kb": [
+      "MK_OrganisasiKomputer"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234204",
+     "nama": "Komputasi Numerik",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_KomputasiNumerik"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EW234201",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 93,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "SM234201",
+     "nama": "Kalkulus 2",
+     "sks": 3,
+     "nilai": 87,
+     "padanan_kb": [
+      "MK_Kalkulus2"
+     ]
+    }
+   ],
+   "mata_kuliah_pilihan": [],
+   "pengambilan_gagal_sebelum_diulang": []
+  },
+  "D02": {
+   "nama": "Bima Prasetyo",
+   "prodi": "TI",
+   "angkatan": 2024,
+   "semester_sekarang": 4,
+   "target_profesi": "P_BackendEngineer",
+   "target_profesi_nama": "Backend Software Engineer",
+   "keterangan": "Pernah cuti 1 semester; mengulang Kalkulus 2",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "EF234101",
+     "nama": "Dasar Pemrograman",
+     "sks": 4,
+     "nilai": 71,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234102",
+     "nama": "Sistem Digital",
+     "sks": 3,
+     "nilai": 62,
+     "padanan_kb": [
+      "MK_SistemDigital"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234103",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 70,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234104",
+     "nama": "Sistem Basis Data",
+     "sks": 4,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 65,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234201",
+     "nama": "Struktur Data",
+     "sks": 4,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234202",
+     "nama": "Sistem Operasi",
+     "sks": 4,
+     "nilai": 68,
+     "padanan_kb": [
+      "MK_SistemOperasi"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234203",
+     "nama": "Organisasi Komputer",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_OrganisasiKomputer"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234204",
+     "nama": "Komputasi Numerik",
+     "sks": 3,
+     "nilai": 67,
+     "padanan_kb": [
+      "MK_KomputasiNumerik"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EW234201",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "SM234201",
+     "nama": "Kalkulus 2",
+     "sks": 3,
+     "nilai": 63,
+     "padanan_kb": [
+      "MK_Kalkulus2"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234301",
+     "nama": "Pemrograman Web",
+     "sks": 3,
+     "nilai": 66,
+     "padanan_kb": [
+      "MK_PemrogramanWeb"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234302",
+     "nama": "Pemrograman Berorientasi Obyek",
+     "sks": 3,
+     "nilai": 74,
+     "padanan_kb": [
+      "MK_PBO"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234303",
+     "nama": "Jaringan Komputer",
+     "sks": 4,
+     "nilai": 65,
+     "padanan_kb": [
+      "MK_JaringanKomputer"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234304",
+     "nama": "Teori Graf",
+     "sks": 3,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_TeoriGraf"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234305",
+     "nama": "Matematika Diskrit",
+     "sks": 3,
+     "nilai": 64,
+     "padanan_kb": [
+      "MK_MatematikaDiskrit"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234307",
+     "nama": "Konsep Pengembangan Perangkat Lunak",
+     "sks": 2,
+     "nilai": 63,
+     "padanan_kb": [
+      "MK_KPPL"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EK234201",
+     "nama": "Konsep Kecerdasan Artifisial",
+     "sks": 3,
+     "nilai": 70,
+     "padanan_kb": [
+      "MK_KonsepKA"
+     ]
+    }
+   ],
+   "mata_kuliah_pilihan": [],
+   "pengambilan_gagal_sebelum_diulang": [
+    {
+     "kode": "SM234201",
+     "nilai": 48
+    }
+   ]
+  },
+  "D03": {
+   "nama": "Clara Anindya",
+   "prodi": "TI",
+   "angkatan": 2024,
+   "semester_sekarang": 5,
+   "target_profesi": "P_UIUXDesigner",
+   "target_profesi_nama": "UI/UX Designer",
+   "keterangan": "Otomata tidak lulus (tidak menjadi prasyarat mata kuliah lain)",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "EF234101",
+     "nama": "Dasar Pemrograman",
+     "sks": 4,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234102",
+     "nama": "Sistem Digital",
+     "sks": 3,
+     "nilai": 72,
+     "padanan_kb": [
+      "MK_SistemDigital"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234103",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234104",
+     "nama": "Sistem Basis Data",
+     "sks": 4,
+     "nilai": 88,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234201",
+     "nama": "Struktur Data",
+     "sks": 4,
+     "nilai": 87,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234202",
+     "nama": "Sistem Operasi",
+     "sks": 4,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_SistemOperasi"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234203",
+     "nama": "Organisasi Komputer",
+     "sks": 3,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_OrganisasiKomputer"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234204",
+     "nama": "Komputasi Numerik",
+     "sks": 3,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_KomputasiNumerik"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EW234201",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 87,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "SM234201",
+     "nama": "Kalkulus 2",
+     "sks": 3,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_Kalkulus2"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234301",
+     "nama": "Pemrograman Web",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_PemrogramanWeb"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234302",
+     "nama": "Pemrograman Berorientasi Obyek",
+     "sks": 3,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_PBO"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234303",
+     "nama": "Jaringan Komputer",
+     "sks": 4,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_JaringanKomputer"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234304",
+     "nama": "Teori Graf",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_TeoriGraf"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234305",
+     "nama": "Matematika Diskrit",
+     "sks": 3,
+     "nilai": 74,
+     "padanan_kb": [
+      "MK_MatematikaDiskrit"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234307",
+     "nama": "Konsep Pengembangan Perangkat Lunak",
+     "sks": 2,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_KPPL"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EK234201",
+     "nama": "Konsep Kecerdasan Artifisial",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_KonsepKA"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234401",
+     "nama": "Pemrograman Jaringan",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_PemrogramanJaringan"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234402",
+     "nama": "Probabilitas dan Statistik",
+     "sks": 3,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_ProbStat"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234403",
+     "nama": "Otomata",
+     "sks": 2,
+     "nilai": 50,
+     "padanan_kb": [
+      "MK_Otomata"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234404",
+     "nama": "Manajemen Basis Data",
+     "sks": 3,
+     "nilai": 72,
+     "padanan_kb": [
+      "MK_ManajemenBasisData"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234405",
+     "nama": "Perancangan dan Analisis Algoritma",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_PAA"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234406",
+     "nama": "Pembelajaran Mesin",
+     "sks": 3,
+     "nilai": 88,
+     "padanan_kb": [
+      "MK_PembelajaranMesin"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234301",
+     "nama": "Perancangan Perangkat Lunak",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_PPL"
+     ]
+    }
+   ],
+   "mata_kuliah_pilihan": [],
+   "pengambilan_gagal_sebelum_diulang": []
+  },
+  "D04": {
+   "nama": "Dewa Mahendra",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester_sekarang": 6,
+   "target_profesi": "P_CloudEngineer",
+   "target_profesi_nama": "Cloud / DevOps Engineer",
+   "keterangan": "Pernah cuti 1 semester; sudah mengambil 2 pilihan semester 5",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "EF234101",
+     "nama": "Dasar Pemrograman",
+     "sks": 4,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234102",
+     "nama": "Sistem Digital",
+     "sks": 3,
+     "nilai": 68,
+     "padanan_kb": [
+      "MK_SistemDigital"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234103",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234104",
+     "nama": "Sistem Basis Data",
+     "sks": 4,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 71,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234201",
+     "nama": "Struktur Data",
+     "sks": 4,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234202",
+     "nama": "Sistem Operasi",
+     "sks": 4,
+     "nilai": 74,
+     "padanan_kb": [
+      "MK_SistemOperasi"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234203",
+     "nama": "Organisasi Komputer",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_OrganisasiKomputer"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234204",
+     "nama": "Komputasi Numerik",
+     "sks": 3,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_KomputasiNumerik"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EW234201",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "SM234201",
+     "nama": "Kalkulus 2",
+     "sks": 3,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_Kalkulus2"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234301",
+     "nama": "Pemrograman Web",
+     "sks": 3,
+     "nilai": 72,
+     "padanan_kb": [
+      "MK_PemrogramanWeb"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234302",
+     "nama": "Pemrograman Berorientasi Obyek",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_PBO"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234303",
+     "nama": "Jaringan Komputer",
+     "sks": 4,
+     "nilai": 71,
+     "padanan_kb": [
+      "MK_JaringanKomputer"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234304",
+     "nama": "Teori Graf",
+     "sks": 3,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_TeoriGraf"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234305",
+     "nama": "Matematika Diskrit",
+     "sks": 3,
+     "nilai": 70,
+     "padanan_kb": [
+      "MK_MatematikaDiskrit"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234307",
+     "nama": "Konsep Pengembangan Perangkat Lunak",
+     "sks": 2,
+     "nilai": 69,
+     "padanan_kb": [
+      "MK_KPPL"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EK234201",
+     "nama": "Konsep Kecerdasan Artifisial",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_KonsepKA"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234401",
+     "nama": "Pemrograman Jaringan",
+     "sks": 3,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_PemrogramanJaringan"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234402",
+     "nama": "Probabilitas dan Statistik",
+     "sks": 3,
+     "nilai": 69,
+     "padanan_kb": [
+      "MK_ProbStat"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234403",
+     "nama": "Otomata",
+     "sks": 2,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_Otomata"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234404",
+     "nama": "Manajemen Basis Data",
+     "sks": 3,
+     "nilai": 68,
+     "padanan_kb": [
+      "MK_ManajemenBasisData"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234405",
+     "nama": "Perancangan dan Analisis Algoritma",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_PAA"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234406",
+     "nama": "Pembelajaran Mesin",
+     "sks": 3,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_PembelajaranMesin"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234301",
+     "nama": "Perancangan Perangkat Lunak",
+     "sks": 3,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_PPL"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234501",
+     "nama": "Pemrograman Berbasis Kerangka Kerja",
+     "sks": 3,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_PBKK"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234502",
+     "nama": "Keamanan Informasi",
+     "sks": 3,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_KeamananInformasi"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234503",
+     "nama": "Pemodelan dan Simulasi",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_PemodelanSimulasi"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234504",
+     "nama": "Grafika Komputer",
+     "sks": 3,
+     "nilai": 74,
+     "padanan_kb": [
+      "MK_GrafikaKomputer"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234505",
+     "nama": "Rekayasa Sistem Berbasis Pengetahuan",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_RSBP"
+     ]
+    }
+   ],
+   "mata_kuliah_pilihan": [
+    {
+     "id_kb": "MK_SistemTerdistribusi",
+     "kode": "EF234508",
+     "nama": "Sistem Terdistribusi",
+     "rmk": "KBJ",
+     "nilai": 81
+    },
+    {
+     "id_kb": "MK_TeknologiAntarJaringan",
+     "kode": "EF234506",
+     "nama": "Teknologi Antar Jaringan",
+     "rmk": "TJKSC",
+     "nilai": 74
+    }
+   ],
+   "pengambilan_gagal_sebelum_diulang": []
+  },
+  "D05": {
+   "nama": "Elsa Wijaya",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester_sekarang": 7,
+   "target_profesi": "P_MLEngineer",
+   "target_profesi_nama": "Machine Learning Engineer",
+   "keterangan": "Nilai Kerja Praktik belum keluar",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "EF234101",
+     "nama": "Dasar Pemrograman",
+     "sks": 4,
+     "nilai": 89,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234102",
+     "nama": "Sistem Digital",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_SistemDigital"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234103",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 88,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234104",
+     "nama": "Sistem Basis Data",
+     "sks": 4,
+     "nilai": 96,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234201",
+     "nama": "Struktur Data",
+     "sks": 4,
+     "nilai": 95,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234202",
+     "nama": "Sistem Operasi",
+     "sks": 4,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_SistemOperasi"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234203",
+     "nama": "Organisasi Komputer",
+     "sks": 3,
+     "nilai": 94,
+     "padanan_kb": [
+      "MK_OrganisasiKomputer"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234204",
+     "nama": "Komputasi Numerik",
+     "sks": 3,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_KomputasiNumerik"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EW234201",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 95,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "SM234201",
+     "nama": "Kalkulus 2",
+     "sks": 3,
+     "nilai": 89,
+     "padanan_kb": [
+      "MK_Kalkulus2"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234301",
+     "nama": "Pemrograman Web",
+     "sks": 3,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_PemrogramanWeb"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234302",
+     "nama": "Pemrograman Berorientasi Obyek",
+     "sks": 3,
+     "nilai": 92,
+     "padanan_kb": [
+      "MK_PBO"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234303",
+     "nama": "Jaringan Komputer",
+     "sks": 4,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_JaringanKomputer"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234304",
+     "nama": "Teori Graf",
+     "sks": 3,
+     "nilai": 91,
+     "padanan_kb": [
+      "MK_TeoriGraf"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234305",
+     "nama": "Matematika Diskrit",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_MatematikaDiskrit"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234307",
+     "nama": "Konsep Pengembangan Perangkat Lunak",
+     "sks": 2,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_KPPL"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EK234201",
+     "nama": "Konsep Kecerdasan Artifisial",
+     "sks": 3,
+     "nilai": 88,
+     "padanan_kb": [
+      "MK_KonsepKA"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234401",
+     "nama": "Pemrograman Jaringan",
+     "sks": 3,
+     "nilai": 90,
+     "padanan_kb": [
+      "MK_PemrogramanJaringan"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234402",
+     "nama": "Probabilitas dan Statistik",
+     "sks": 3,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_ProbStat"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234403",
+     "nama": "Otomata",
+     "sks": 2,
+     "nilai": 89,
+     "padanan_kb": [
+      "MK_Otomata"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234404",
+     "nama": "Manajemen Basis Data",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_ManajemenBasisData"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234405",
+     "nama": "Perancangan dan Analisis Algoritma",
+     "sks": 3,
+     "nilai": 88,
+     "padanan_kb": [
+      "MK_PAA"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234406",
+     "nama": "Pembelajaran Mesin",
+     "sks": 3,
+     "nilai": 96,
+     "padanan_kb": [
+      "MK_PembelajaranMesin"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234301",
+     "nama": "Perancangan Perangkat Lunak",
+     "sks": 3,
+     "nilai": 91,
+     "padanan_kb": [
+      "MK_PPL"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234501",
+     "nama": "Pemrograman Berbasis Kerangka Kerja",
+     "sks": 3,
+     "nilai": 96,
+     "padanan_kb": [
+      "MK_PBKK"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234502",
+     "nama": "Keamanan Informasi",
+     "sks": 3,
+     "nilai": 87,
+     "padanan_kb": [
+      "MK_KeamananInformasi"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234503",
+     "nama": "Pemodelan dan Simulasi",
+     "sks": 3,
+     "nilai": 95,
+     "padanan_kb": [
+      "MK_PemodelanSimulasi"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234504",
+     "nama": "Grafika Komputer",
+     "sks": 3,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_GrafikaKomputer"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234505",
+     "nama": "Rekayasa Sistem Berbasis Pengetahuan",
+     "sks": 3,
+     "nilai": 94,
+     "padanan_kb": [
+      "MK_RSBP"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "EF234601",
+     "nama": "Pemrograman Perangkat Bergerak",
+     "sks": 3,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_PPB"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "EF234602",
+     "nama": "Interaksi Manusia dan Komputer",
+     "sks": 3,
+     "nilai": 93,
+     "padanan_kb": [
+      "MK_IMK"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "EF234603",
+     "nama": "Kerja Praktik",
+     "sks": 4,
+     "nilai": null,
+     "padanan_kb": [
+      "MK_KerjaPraktik"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "EF234622",
+     "nama": "Capstone Project",
+     "sks": 3,
+     "nilai": 90,
+     "padanan_kb": [
+      "MK_Capstone"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG23490X",
+     "nama": "Agama",
+     "sks": 2,
+     "nilai": 93,
+     "padanan_kb": [
+      "MK_Agama"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234913",
+     "nama": "Kewarganegaraan",
+     "sks": 2,
+     "nilai": 93,
+     "padanan_kb": [
+      "MK_Kewarganegaraan"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234914",
+     "nama": "Bahasa Inggris",
+     "sks": 2,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_BahasaInggris"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234915",
+     "nama": "Technopreneurship",
+     "sks": 2,
+     "nilai": 92,
+     "padanan_kb": [
+      "MK_Technopreneurship"
+     ]
+    }
+   ],
+   "mata_kuliah_pilihan": [
+    {
+     "id_kb": "MK_DataMining",
+     "kode": "EF234518",
+     "nama": "Data Mining",
+     "rmk": "KCV",
+     "nilai": 90
+    },
+    {
+     "id_kb": "MK_PCVK",
+     "kode": "EF234517",
+     "nama": "Pengolahan Citra dan Visi Komputer",
+     "rmk": "KCV",
+     "nilai": 86
+    }
+   ],
+   "pengambilan_gagal_sebelum_diulang": []
+  },
+  "D06": {
+   "nama": "Farhan Hakim",
+   "prodi": "TI",
+   "angkatan": 2022,
+   "semester_sekarang": 8,
+   "target_profesi": "P_GameDeveloper",
+   "target_profesi_nama": "Game Developer",
+   "keterangan": "Pernah cuti 1 semester; fokus rumpun GIGA",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "EF234101",
+     "nama": "Dasar Pemrograman",
+     "sks": 4,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234102",
+     "nama": "Sistem Digital",
+     "sks": 3,
+     "nilai": 70,
+     "padanan_kb": [
+      "MK_SistemDigital"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234103",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234104",
+     "nama": "Sistem Basis Data",
+     "sks": 4,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234201",
+     "nama": "Struktur Data",
+     "sks": 4,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234202",
+     "nama": "Sistem Operasi",
+     "sks": 4,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_SistemOperasi"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234203",
+     "nama": "Organisasi Komputer",
+     "sks": 3,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_OrganisasiKomputer"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234204",
+     "nama": "Komputasi Numerik",
+     "sks": 3,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_KomputasiNumerik"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EW234201",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "SM234201",
+     "nama": "Kalkulus 2",
+     "sks": 3,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_Kalkulus2"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234301",
+     "nama": "Pemrograman Web",
+     "sks": 3,
+     "nilai": 74,
+     "padanan_kb": [
+      "MK_PemrogramanWeb"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234302",
+     "nama": "Pemrograman Berorientasi Obyek",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_PBO"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234303",
+     "nama": "Jaringan Komputer",
+     "sks": 4,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_JaringanKomputer"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234304",
+     "nama": "Teori Graf",
+     "sks": 3,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_TeoriGraf"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234305",
+     "nama": "Matematika Diskrit",
+     "sks": 3,
+     "nilai": 72,
+     "padanan_kb": [
+      "MK_MatematikaDiskrit"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234307",
+     "nama": "Konsep Pengembangan Perangkat Lunak",
+     "sks": 2,
+     "nilai": 71,
+     "padanan_kb": [
+      "MK_KPPL"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EK234201",
+     "nama": "Konsep Kecerdasan Artifisial",
+     "sks": 3,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_KonsepKA"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234401",
+     "nama": "Pemrograman Jaringan",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_PemrogramanJaringan"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234402",
+     "nama": "Probabilitas dan Statistik",
+     "sks": 3,
+     "nilai": 71,
+     "padanan_kb": [
+      "MK_ProbStat"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234403",
+     "nama": "Otomata",
+     "sks": 2,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_Otomata"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234404",
+     "nama": "Manajemen Basis Data",
+     "sks": 3,
+     "nilai": 70,
+     "padanan_kb": [
+      "MK_ManajemenBasisData"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234405",
+     "nama": "Perancangan dan Analisis Algoritma",
+     "sks": 3,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_PAA"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234406",
+     "nama": "Pembelajaran Mesin",
+     "sks": 3,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_PembelajaranMesin"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234301",
+     "nama": "Perancangan Perangkat Lunak",
+     "sks": 3,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_PPL"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234501",
+     "nama": "Pemrograman Berbasis Kerangka Kerja",
+     "sks": 3,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_PBKK"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234502",
+     "nama": "Keamanan Informasi",
+     "sks": 3,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_KeamananInformasi"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234503",
+     "nama": "Pemodelan dan Simulasi",
+     "sks": 3,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_PemodelanSimulasi"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234504",
+     "nama": "Grafika Komputer",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_GrafikaKomputer"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234505",
+     "nama": "Rekayasa Sistem Berbasis Pengetahuan",
+     "sks": 3,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_RSBP"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "EF234601",
+     "nama": "Pemrograman Perangkat Bergerak",
+     "sks": 3,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_PPB"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "EF234602",
+     "nama": "Interaksi Manusia dan Komputer",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_IMK"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "EF234603",
+     "nama": "Kerja Praktik",
+     "sks": 4,
+     "nilai": 74,
+     "padanan_kb": [
+      "MK_KerjaPraktik"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "EF234622",
+     "nama": "Capstone Project",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_Capstone"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG23490X",
+     "nama": "Agama",
+     "sks": 2,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_Agama"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234913",
+     "nama": "Kewarganegaraan",
+     "sks": 2,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_Kewarganegaraan"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234914",
+     "nama": "Bahasa Inggris",
+     "sks": 2,
+     "nilai": 74,
+     "padanan_kb": [
+      "MK_BahasaInggris"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234915",
+     "nama": "Technopreneurship",
+     "sks": 2,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_Technopreneurship"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "EF234701",
+     "nama": "Etika Profesi",
+     "sks": 2,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_EtikaProfesi"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "EF234702",
+     "nama": "Proposal Tugas Akhir",
+     "sks": 2,
+     "nilai": 72,
+     "padanan_kb": [
+      "MK_ProposalTA"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "UG234911",
+     "nama": "Pancasila",
+     "sks": 2,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_Pancasila"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "UG234912",
+     "nama": "Bahasa Indonesia",
+     "sks": 2,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_BahasaIndonesia"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "UG234916",
+     "nama": "Aplikasi Teknologi dan Transformasi Digital",
+     "sks": 3,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_ATTD"
+     ]
+    }
+   ],
+   "mata_kuliah_pilihan": [
+    {
+     "id_kb": "MK_TeknikPengembanganGame",
+     "kode": "EF234511",
+     "nama": "Teknik Pengembangan Game",
+     "rmk": "GIGA",
+     "nilai": 86
+    },
+    {
+     "id_kb": "MK_GameEngine",
+     "kode": "EF234618",
+     "nama": "Game Engine",
+     "rmk": "GIGA",
+     "nilai": 88
+    },
+    {
+     "id_kb": "MK_Animasi3D",
+     "kode": "EF234612",
+     "nama": "Animasi Komputer dan Pemodelan 3D",
+     "rmk": "GIGA",
+     "nilai": 84
+    },
+    {
+     "id_kb": "MK_RealitasX",
+     "kode": "EF234711",
+     "nama": "Realitas X",
+     "rmk": "GIGA",
+     "nilai": 80
+    }
+   ],
+   "pengambilan_gagal_sebelum_diulang": []
+  },
+  "D07": {
+   "nama": "Gilang Saputra",
+   "prodi": "TI",
+   "angkatan": 2022,
+   "semester_sekarang": 9,
+   "target_profesi": "P_NetworkEngineer",
+   "target_profesi_nama": "Network Engineer",
+   "keterangan": "Melewati masa studi normal; Tugas Akhir belum lulus",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "EF234101",
+     "nama": "Dasar Pemrograman",
+     "sks": 4,
+     "nilai": 69,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234102",
+     "nama": "Sistem Digital",
+     "sks": 3,
+     "nilai": 60,
+     "padanan_kb": [
+      "MK_SistemDigital"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234103",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 68,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EF234104",
+     "nama": "Sistem Basis Data",
+     "sks": 4,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 63,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234201",
+     "nama": "Struktur Data",
+     "sks": 4,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234202",
+     "nama": "Sistem Operasi",
+     "sks": 4,
+     "nilai": 66,
+     "padanan_kb": [
+      "MK_SistemOperasi"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234203",
+     "nama": "Organisasi Komputer",
+     "sks": 3,
+     "nilai": 74,
+     "padanan_kb": [
+      "MK_OrganisasiKomputer"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EF234204",
+     "nama": "Komputasi Numerik",
+     "sks": 3,
+     "nilai": 65,
+     "padanan_kb": [
+      "MK_KomputasiNumerik"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EW234201",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "SM234201",
+     "nama": "Kalkulus 2",
+     "sks": 3,
+     "nilai": 69,
+     "padanan_kb": [
+      "MK_Kalkulus2"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234301",
+     "nama": "Pemrograman Web",
+     "sks": 3,
+     "nilai": 64,
+     "padanan_kb": [
+      "MK_PemrogramanWeb"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234302",
+     "nama": "Pemrograman Berorientasi Obyek",
+     "sks": 3,
+     "nilai": 72,
+     "padanan_kb": [
+      "MK_PBO"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234303",
+     "nama": "Jaringan Komputer",
+     "sks": 4,
+     "nilai": 63,
+     "padanan_kb": [
+      "MK_JaringanKomputer"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234304",
+     "nama": "Teori Graf",
+     "sks": 3,
+     "nilai": 71,
+     "padanan_kb": [
+      "MK_TeoriGraf"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234305",
+     "nama": "Matematika Diskrit",
+     "sks": 3,
+     "nilai": 62,
+     "padanan_kb": [
+      "MK_MatematikaDiskrit"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EF234307",
+     "nama": "Konsep Pengembangan Perangkat Lunak",
+     "sks": 2,
+     "nilai": 61,
+     "padanan_kb": [
+      "MK_KPPL"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EK234201",
+     "nama": "Konsep Kecerdasan Artifisial",
+     "sks": 3,
+     "nilai": 68,
+     "padanan_kb": [
+      "MK_KonsepKA"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234401",
+     "nama": "Pemrograman Jaringan",
+     "sks": 3,
+     "nilai": 70,
+     "padanan_kb": [
+      "MK_PemrogramanJaringan"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234402",
+     "nama": "Probabilitas dan Statistik",
+     "sks": 3,
+     "nilai": 61,
+     "padanan_kb": [
+      "MK_ProbStat"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234403",
+     "nama": "Otomata",
+     "sks": 2,
+     "nilai": 69,
+     "padanan_kb": [
+      "MK_Otomata"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234404",
+     "nama": "Manajemen Basis Data",
+     "sks": 3,
+     "nilai": 60,
+     "padanan_kb": [
+      "MK_ManajemenBasisData"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234405",
+     "nama": "Perancangan dan Analisis Algoritma",
+     "sks": 3,
+     "nilai": 68,
+     "padanan_kb": [
+      "MK_PAA"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EF234406",
+     "nama": "Pembelajaran Mesin",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_PembelajaranMesin"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234301",
+     "nama": "Perancangan Perangkat Lunak",
+     "sks": 3,
+     "nilai": 71,
+     "padanan_kb": [
+      "MK_PPL"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234501",
+     "nama": "Pemrograman Berbasis Kerangka Kerja",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_PBKK"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234502",
+     "nama": "Keamanan Informasi",
+     "sks": 3,
+     "nilai": 67,
+     "padanan_kb": [
+      "MK_KeamananInformasi"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234503",
+     "nama": "Pemodelan dan Simulasi",
+     "sks": 3,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_PemodelanSimulasi"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234504",
+     "nama": "Grafika Komputer",
+     "sks": 3,
+     "nilai": 66,
+     "padanan_kb": [
+      "MK_GrafikaKomputer"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EF234505",
+     "nama": "Rekayasa Sistem Berbasis Pengetahuan",
+     "sks": 3,
+     "nilai": 74,
+     "padanan_kb": [
+      "MK_RSBP"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "EF234601",
+     "nama": "Pemrograman Perangkat Bergerak",
+     "sks": 3,
+     "nilai": 65,
+     "padanan_kb": [
+      "MK_PPB"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "EF234602",
+     "nama": "Interaksi Manusia dan Komputer",
+     "sks": 3,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_IMK"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "EF234603",
+     "nama": "Kerja Praktik",
+     "sks": 4,
+     "nilai": 64,
+     "padanan_kb": [
+      "MK_KerjaPraktik"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "EF234622",
+     "nama": "Capstone Project",
+     "sks": 3,
+     "nilai": 70,
+     "padanan_kb": [
+      "MK_Capstone"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG23490X",
+     "nama": "Agama",
+     "sks": 2,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_Agama"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234913",
+     "nama": "Kewarganegaraan",
+     "sks": 2,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_Kewarganegaraan"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234914",
+     "nama": "Bahasa Inggris",
+     "sks": 2,
+     "nilai": 64,
+     "padanan_kb": [
+      "MK_BahasaInggris"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234915",
+     "nama": "Technopreneurship",
+     "sks": 2,
+     "nilai": 72,
+     "padanan_kb": [
+      "MK_Technopreneurship"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "EF234701",
+     "nama": "Etika Profesi",
+     "sks": 2,
+     "nilai": 71,
+     "padanan_kb": [
+      "MK_EtikaProfesi"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "EF234702",
+     "nama": "Proposal Tugas Akhir",
+     "sks": 2,
+     "nilai": 62,
+     "padanan_kb": [
+      "MK_ProposalTA"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "UG234911",
+     "nama": "Pancasila",
+     "sks": 2,
+     "nilai": 74,
+     "padanan_kb": [
+      "MK_Pancasila"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "UG234912",
+     "nama": "Bahasa Indonesia",
+     "sks": 2,
+     "nilai": 65,
+     "padanan_kb": [
+      "MK_BahasaIndonesia"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "UG234916",
+     "nama": "Aplikasi Teknologi dan Transformasi Digital",
+     "sks": 3,
+     "nilai": 63,
+     "padanan_kb": [
+      "MK_ATTD"
+     ]
+    },
+    {
+     "semester": 8,
+     "kode": "EF234801",
+     "nama": "Tugas Akhir",
+     "sks": 5,
+     "nilai": 40,
+     "padanan_kb": [
+      "MK_TugasAkhir"
+     ]
+    }
+   ],
+   "mata_kuliah_pilihan": [
+    {
+     "id_kb": "MK_TeknologiAntarJaringan",
+     "kode": "EF234506",
+     "nama": "Teknologi Antar Jaringan",
+     "rmk": "TJKSC",
+     "nilai": 76
+    },
+    {
+     "id_kb": "MK_JaringanNirkabel",
+     "kode": "EF234507",
+     "nama": "Jaringan Nirkabel",
+     "rmk": "TJKSC",
+     "nilai": 72
+    },
+    {
+     "id_kb": "MK_KeamananJaringan",
+     "kode": "EF234606",
+     "nama": "Keamanan Jaringan",
+     "rmk": "TJKSC",
+     "nilai": 70
+    },
+    {
+     "id_kb": "MK_KomputasiPervasif",
+     "kode": "EF234605",
+     "nama": "Komputasi Pervasif dan Jaringan Sensor",
+     "rmk": "KBJ",
+     "nilai": 71
+    }
+   ],
+   "pengambilan_gagal_sebelum_diulang": []
+  },
+  "D08": {
+   "nama": "Hanif Ramadhan",
+   "prodi": "RPL",
+   "angkatan": 2025,
+   "semester_sekarang": 3,
+   "target_profesi": "P_QAEngineer",
+   "target_profesi_nama": "Software QA Engineer",
+   "keterangan": "Mahasiswa RPL tahun kedua",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "ER234101",
+     "nama": "Pengembangan Perangkat Lunak",
+     "sks": 3,
+     "nilai": 87,
+     "padanan_kb": [
+      "MK_KPPL"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234102",
+     "nama": "Dasar Pemrograman",
+     "sks": 3,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234103",
+     "nama": "Sistem Digital dan Organisasi Komputer",
+     "sks": 3,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_SistemDigital",
+      "MK_OrganisasiKomputer"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234104",
+     "nama": "Sistem Basis Data",
+     "sks": 4,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234105",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 74,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EE234101",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234201",
+     "nama": "Rekayasa Kebutuhan",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_RekayasaKebutuhan"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234202",
+     "nama": "Pemrograman Berorientasi Obyek",
+     "sks": 3,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_PBO"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234203",
+     "nama": "Struktur Data",
+     "sks": 3,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234204",
+     "nama": "Komputasi Numerik",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_KomputasiNumerik"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234205",
+     "nama": "Matematika Diskrit",
+     "sks": 3,
+     "nilai": 74,
+     "padanan_kb": [
+      "MK_MatematikaDiskrit"
+     ]
+    }
+   ],
+   "mata_kuliah_pilihan": [],
+   "pengambilan_gagal_sebelum_diulang": []
+  },
+  "D09": {
+   "nama": "Intan Permata",
+   "prodi": "RPL",
+   "angkatan": 2024,
+   "semester_sekarang": 5,
+   "target_profesi": "P_SystemAnalyst",
+   "target_profesi_nama": "System Analyst",
+   "keterangan": "Analisis dan Perancangan SI tidak punya padanan di kurikulum TI",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "ER234101",
+     "nama": "Pengembangan Perangkat Lunak",
+     "sks": 3,
+     "nilai": 91,
+     "padanan_kb": [
+      "MK_KPPL"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234102",
+     "nama": "Dasar Pemrograman",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234103",
+     "nama": "Sistem Digital dan Organisasi Komputer",
+     "sks": 3,
+     "nilai": 90,
+     "padanan_kb": [
+      "MK_SistemDigital",
+      "MK_OrganisasiKomputer"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234104",
+     "nama": "Sistem Basis Data",
+     "sks": 4,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234105",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 89,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EE234101",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234201",
+     "nama": "Rekayasa Kebutuhan",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_RekayasaKebutuhan"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234202",
+     "nama": "Pemrograman Berorientasi Obyek",
+     "sks": 3,
+     "nilai": 88,
+     "padanan_kb": [
+      "MK_PBO"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234203",
+     "nama": "Struktur Data",
+     "sks": 3,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234204",
+     "nama": "Komputasi Numerik",
+     "sks": 3,
+     "nilai": 87,
+     "padanan_kb": [
+      "MK_KomputasiNumerik"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234205",
+     "nama": "Matematika Diskrit",
+     "sks": 3,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_MatematikaDiskrit"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234301",
+     "nama": "Sistem Operasi dan Jaringan Komputer",
+     "sks": 3,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_SistemOperasi",
+      "MK_JaringanKomputer"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234302",
+     "nama": "Pemrograman Web",
+     "sks": 3,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_PemrogramanWeb"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234303",
+     "nama": "Konsep Kecerdasan Artifisial",
+     "sks": 3,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_KonsepKA"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234305",
+     "nama": "Perancangan dan Analisis Algoritma",
+     "sks": 3,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_PAA"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234305b",
+     "nama": "Pemrograman Perangkat Bergerak",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_PPB"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234306",
+     "nama": "Teori Graf",
+     "sks": 3,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_TeoriGraf"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234307",
+     "nama": "Perancangan Perangkat Lunak",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_PPL"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234401",
+     "nama": "Analisis dan Perancangan Sistem Informasi",
+     "sks": 3,
+     "nilai": 75,
+     "padanan_kb": []
+    },
+    {
+     "semester": 4,
+     "kode": "ER234402",
+     "nama": "Konstruksi Perangkat Lunak",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_KonstruksiPL"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234403",
+     "nama": "Arsitektur Perangkat Lunak",
+     "sks": 3,
+     "nilai": 91,
+     "padanan_kb": [
+      "MK_ArsitekturPL"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234404",
+     "nama": "Otomata",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_Otomata"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234405",
+     "nama": "Probabilistik dan Statistik",
+     "sks": 3,
+     "nilai": 90,
+     "padanan_kb": [
+      "MK_ProbStat"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234406",
+     "nama": "Interaksi Manusia dan Komputer",
+     "sks": 3,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_IMK"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234407",
+     "nama": "Pemrograman Berbasis Kerangka Kerja",
+     "sks": 3,
+     "nilai": 89,
+     "padanan_kb": [
+      "MK_PBKK"
+     ]
+    }
+   ],
+   "mata_kuliah_pilihan": [],
+   "pengambilan_gagal_sebelum_diulang": []
+  },
+  "D10": {
+   "nama": "Jordan Siregar",
+   "prodi": "RPL",
+   "angkatan": 2023,
+   "semester_sekarang": 7,
+   "target_profesi": "P_BackendEngineer",
+   "target_profesi_nama": "Backend Software Engineer",
+   "keterangan": "Mengambil pilihan lintas rumpun (KBJ, MCI)",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "ER234101",
+     "nama": "Pengembangan Perangkat Lunak",
+     "sks": 3,
+     "nilai": 89,
+     "padanan_kb": [
+      "MK_KPPL"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234102",
+     "nama": "Dasar Pemrograman",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234103",
+     "nama": "Sistem Digital dan Organisasi Komputer",
+     "sks": 3,
+     "nilai": 88,
+     "padanan_kb": [
+      "MK_SistemDigital",
+      "MK_OrganisasiKomputer"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234104",
+     "nama": "Sistem Basis Data",
+     "sks": 4,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234105",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 87,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EE234101",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234201",
+     "nama": "Rekayasa Kebutuhan",
+     "sks": 3,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_RekayasaKebutuhan"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234202",
+     "nama": "Pemrograman Berorientasi Obyek",
+     "sks": 3,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_PBO"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234203",
+     "nama": "Struktur Data",
+     "sks": 3,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234204",
+     "nama": "Komputasi Numerik",
+     "sks": 3,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_KomputasiNumerik"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234205",
+     "nama": "Matematika Diskrit",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_MatematikaDiskrit"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234301",
+     "nama": "Sistem Operasi dan Jaringan Komputer",
+     "sks": 3,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_SistemOperasi",
+      "MK_JaringanKomputer"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234302",
+     "nama": "Pemrograman Web",
+     "sks": 3,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_PemrogramanWeb"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234303",
+     "nama": "Konsep Kecerdasan Artifisial",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_KonsepKA"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234305",
+     "nama": "Perancangan dan Analisis Algoritma",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_PAA"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234305b",
+     "nama": "Pemrograman Perangkat Bergerak",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_PPB"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234306",
+     "nama": "Teori Graf",
+     "sks": 3,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_TeoriGraf"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234307",
+     "nama": "Perancangan Perangkat Lunak",
+     "sks": 3,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_PPL"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234401",
+     "nama": "Analisis dan Perancangan Sistem Informasi",
+     "sks": 3,
+     "nilai": 73,
+     "padanan_kb": []
+    },
+    {
+     "semester": 4,
+     "kode": "ER234402",
+     "nama": "Konstruksi Perangkat Lunak",
+     "sks": 3,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_KonstruksiPL"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234403",
+     "nama": "Arsitektur Perangkat Lunak",
+     "sks": 3,
+     "nilai": 89,
+     "padanan_kb": [
+      "MK_ArsitekturPL"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234404",
+     "nama": "Otomata",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_Otomata"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234405",
+     "nama": "Probabilistik dan Statistik",
+     "sks": 3,
+     "nilai": 88,
+     "padanan_kb": [
+      "MK_ProbStat"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234406",
+     "nama": "Interaksi Manusia dan Komputer",
+     "sks": 3,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_IMK"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234407",
+     "nama": "Pemrograman Berbasis Kerangka Kerja",
+     "sks": 3,
+     "nilai": 87,
+     "padanan_kb": [
+      "MK_PBKK"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "ER234501",
+     "nama": "Metode Formal",
+     "sks": 3,
+     "nilai": 79,
+     "padanan_kb": []
+    },
+    {
+     "semester": 5,
+     "kode": "ER234502",
+     "nama": "Pengujian Perangkat Lunak",
+     "sks": 3,
+     "nilai": 87,
+     "padanan_kb": []
+    },
+    {
+     "semester": 5,
+     "kode": "ER234503",
+     "nama": "Kualitas Perangkat Lunak",
+     "sks": 3,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_KualitasPL"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "ER234504",
+     "nama": "Manajemen Proyek Perangkat Lunak",
+     "sks": 3,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_ManajemenProyekPL"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "ER234505",
+     "nama": "Evolusi Perangkat Lunak",
+     "sks": 3,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_EvolusiPL"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "ER234601",
+     "nama": "Proyek Perangkat Lunak",
+     "sks": 4,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_Capstone"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "ER234602",
+     "nama": "Kerja Praktek",
+     "sks": 5,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_KerjaPraktik"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG23490X",
+     "nama": "Agama",
+     "sks": 2,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_Agama"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234913",
+     "nama": "Kewarganegaraan",
+     "sks": 2,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_Kewarganegaraan"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234914",
+     "nama": "Bahasa Inggris",
+     "sks": 2,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_BahasaInggris"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234915",
+     "nama": "Teknopreneur",
+     "sks": 2,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_Technopreneurship"
+     ]
+    }
+   ],
+   "mata_kuliah_pilihan": [
+    {
+     "id_kb": "MK_SistemTerdistribusi",
+     "kode": "EF234508",
+     "nama": "Sistem Terdistribusi",
+     "rmk": "KBJ",
+     "nilai": 80
+    },
+    {
+     "id_kb": "MK_PemrogramanAntarmuka",
+     "kode": "EF234608",
+     "nama": "Pemrograman Berbasis Antarmuka",
+     "rmk": "RPL",
+     "nilai": 84
+    },
+    {
+     "id_kb": "MK_BasisDataTerdistribusi",
+     "kode": "EF234616",
+     "nama": "Basis Data Terdistribusi",
+     "rmk": "MCI",
+     "nilai": 78
+    }
+   ],
+   "pengambilan_gagal_sebelum_diulang": []
+  },
+  "D11": {
+   "nama": "Kezia Natalia",
+   "prodi": "RPL",
+   "angkatan": 2022,
+   "semester_sekarang": 8,
+   "target_profesi": "P_ITProjectManager",
+   "target_profesi_nama": "IT Project Manager",
+   "keterangan": "Pernah cuti 1 semester; minat manajemen proyek",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "ER234101",
+     "nama": "Pengembangan Perangkat Lunak",
+     "sks": 3,
+     "nilai": 92,
+     "padanan_kb": [
+      "MK_KPPL"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234102",
+     "nama": "Dasar Pemrograman",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234103",
+     "nama": "Sistem Digital dan Organisasi Komputer",
+     "sks": 3,
+     "nilai": 91,
+     "padanan_kb": [
+      "MK_SistemDigital",
+      "MK_OrganisasiKomputer"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234104",
+     "nama": "Sistem Basis Data",
+     "sks": 4,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "ER234105",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 90,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EE234101",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234201",
+     "nama": "Rekayasa Kebutuhan",
+     "sks": 3,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_RekayasaKebutuhan"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234202",
+     "nama": "Pemrograman Berorientasi Obyek",
+     "sks": 3,
+     "nilai": 89,
+     "padanan_kb": [
+      "MK_PBO"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234203",
+     "nama": "Struktur Data",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234204",
+     "nama": "Komputasi Numerik",
+     "sks": 3,
+     "nilai": 88,
+     "padanan_kb": [
+      "MK_KomputasiNumerik"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "ER234205",
+     "nama": "Matematika Diskrit",
+     "sks": 3,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_MatematikaDiskrit"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234301",
+     "nama": "Sistem Operasi dan Jaringan Komputer",
+     "sks": 3,
+     "nilai": 87,
+     "padanan_kb": [
+      "MK_SistemOperasi",
+      "MK_JaringanKomputer"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234302",
+     "nama": "Pemrograman Web",
+     "sks": 3,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_PemrogramanWeb"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234303",
+     "nama": "Konsep Kecerdasan Artifisial",
+     "sks": 3,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_KonsepKA"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234305",
+     "nama": "Perancangan dan Analisis Algoritma",
+     "sks": 3,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_PAA"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234305b",
+     "nama": "Pemrograman Perangkat Bergerak",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_PPB"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234306",
+     "nama": "Teori Graf",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_TeoriGraf"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "ER234307",
+     "nama": "Perancangan Perangkat Lunak",
+     "sks": 3,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_PPL"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234401",
+     "nama": "Analisis dan Perancangan Sistem Informasi",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": []
+    },
+    {
+     "semester": 4,
+     "kode": "ER234402",
+     "nama": "Konstruksi Perangkat Lunak",
+     "sks": 3,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_KonstruksiPL"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234403",
+     "nama": "Arsitektur Perangkat Lunak",
+     "sks": 3,
+     "nilai": 92,
+     "padanan_kb": [
+      "MK_ArsitekturPL"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234404",
+     "nama": "Otomata",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_Otomata"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234405",
+     "nama": "Probabilistik dan Statistik",
+     "sks": 3,
+     "nilai": 91,
+     "padanan_kb": [
+      "MK_ProbStat"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234406",
+     "nama": "Interaksi Manusia dan Komputer",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_IMK"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "ER234407",
+     "nama": "Pemrograman Berbasis Kerangka Kerja",
+     "sks": 3,
+     "nilai": 90,
+     "padanan_kb": [
+      "MK_PBKK"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "ER234501",
+     "nama": "Metode Formal",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": []
+    },
+    {
+     "semester": 5,
+     "kode": "ER234502",
+     "nama": "Pengujian Perangkat Lunak",
+     "sks": 3,
+     "nilai": 90,
+     "padanan_kb": []
+    },
+    {
+     "semester": 5,
+     "kode": "ER234503",
+     "nama": "Kualitas Perangkat Lunak",
+     "sks": 3,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_KualitasPL"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "ER234504",
+     "nama": "Manajemen Proyek Perangkat Lunak",
+     "sks": 3,
+     "nilai": 89,
+     "padanan_kb": [
+      "MK_ManajemenProyekPL"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "ER234505",
+     "nama": "Evolusi Perangkat Lunak",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_EvolusiPL"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "ER234601",
+     "nama": "Proyek Perangkat Lunak",
+     "sks": 4,
+     "nilai": 88,
+     "padanan_kb": [
+      "MK_Capstone"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "ER234602",
+     "nama": "Kerja Praktek",
+     "sks": 5,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_KerjaPraktik"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG23490X",
+     "nama": "Agama",
+     "sks": 2,
+     "nilai": 89,
+     "padanan_kb": [
+      "MK_Agama"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234913",
+     "nama": "Kewarganegaraan",
+     "sks": 2,
+     "nilai": 89,
+     "padanan_kb": [
+      "MK_Kewarganegaraan"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234914",
+     "nama": "Bahasa Inggris",
+     "sks": 2,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_BahasaInggris"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234915",
+     "nama": "Teknopreneur",
+     "sks": 2,
+     "nilai": 88,
+     "padanan_kb": [
+      "MK_Technopreneurship"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "ER234701",
+     "nama": "Etika Profesi",
+     "sks": 2,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_EtikaProfesi"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "ER234702",
+     "nama": "Pra Tugas Akhir",
+     "sks": 3,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_ProposalTA"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "UG234911",
+     "nama": "Pancasila",
+     "sks": 2,
+     "nilai": 90,
+     "padanan_kb": [
+      "MK_Pancasila"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "UG234912",
+     "nama": "Bahasa Indonesia",
+     "sks": 2,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_BahasaIndonesia"
+     ]
+    },
+    {
+     "semester": 7,
+     "kode": "UG234916",
+     "nama": "Aplikasi Teknologi dan Transformasi Digital",
+     "sks": 3,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_ATTD"
+     ]
+    }
+   ],
+   "mata_kuliah_pilihan": [
+    {
+     "id_kb": "MK_TataKelolaTI",
+     "kode": "EF234514",
+     "nama": "Tata Kelola Teknologi Informasi",
+     "rmk": "MCI",
+     "nilai": 82
+    },
+    {
+     "id_kb": "MK_SistemEnterprise",
+     "kode": "EF234513",
+     "nama": "Sistem Enterprise",
+     "rmk": "MCI",
+     "nilai": 85
+    },
+    {
+     "id_kb": "MK_DesainUX",
+     "kode": "EF234614",
+     "nama": "Desain Pengalaman Pengguna",
+     "rmk": "GIGA",
+     "nilai": 80
+    }
+   ],
+   "pengambilan_gagal_sebelum_diulang": []
+  },
+  "D12": {
+   "nama": "Lintang Ayu",
+   "prodi": "RKA",
+   "angkatan": 2025,
+   "semester_sekarang": 3,
+   "target_profesi": "P_NLPEngineer",
+   "target_profesi_nama": "NLP Engineer",
+   "keterangan": "Mahasiswa RKA tahun kedua",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "EA234101",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 90,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234102",
+     "nama": "Dasar Pemrograman",
+     "sks": 3,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234103",
+     "nama": "Matematika Diskrit",
+     "sks": 2,
+     "nilai": 89,
+     "padanan_kb": [
+      "MK_MatematikaDiskrit"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234104",
+     "nama": "Sistem Operasi",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_SistemOperasi"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234105",
+     "nama": "Basis Data",
+     "sks": 3,
+     "nilai": 88,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EW234101",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234201",
+     "nama": "Probabilitas dan Statistik",
+     "sks": 3,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_ProbStat"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234202",
+     "nama": "Konsep Kecerdasan Artifisial",
+     "sks": 3,
+     "nilai": 87,
+     "padanan_kb": [
+      "MK_KonsepKA"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234203",
+     "nama": "Struktur Data",
+     "sks": 3,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234204",
+     "nama": "Jaringan Komputer",
+     "sks": 3,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_JaringanKomputer"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234205",
+     "nama": "Teori Graf",
+     "sks": 2,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_TeoriGraf"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "SM234201",
+     "nama": "Kalkulus 2",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_Kalkulus2"
+     ]
+    }
+   ],
+   "mata_kuliah_pilihan": [],
+   "pengambilan_gagal_sebelum_diulang": []
+  },
+  "D13": {
+   "nama": "Muhammad Rizky",
+   "prodi": "RKA",
+   "angkatan": 2024,
+   "semester_sekarang": 4,
+   "target_profesi": "P_CVEngineer",
+   "target_profesi_nama": "Computer Vision Engineer",
+   "keterangan": "Pernah cuti 1 semester; nilai Pembelajaran Mesin belum diinput",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "EA234101",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234102",
+     "nama": "Dasar Pemrograman",
+     "sks": 3,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234103",
+     "nama": "Matematika Diskrit",
+     "sks": 2,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_MatematikaDiskrit"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234104",
+     "nama": "Sistem Operasi",
+     "sks": 3,
+     "nilai": 72,
+     "padanan_kb": [
+      "MK_SistemOperasi"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234105",
+     "nama": "Basis Data",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EW234101",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 69,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234201",
+     "nama": "Probabilitas dan Statistik",
+     "sks": 3,
+     "nilai": 71,
+     "padanan_kb": [
+      "MK_ProbStat"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234202",
+     "nama": "Konsep Kecerdasan Artifisial",
+     "sks": 3,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_KonsepKA"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234203",
+     "nama": "Struktur Data",
+     "sks": 3,
+     "nilai": 70,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234204",
+     "nama": "Jaringan Komputer",
+     "sks": 3,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_JaringanKomputer"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234205",
+     "nama": "Teori Graf",
+     "sks": 2,
+     "nilai": 69,
+     "padanan_kb": [
+      "MK_TeoriGraf"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "SM234201",
+     "nama": "Kalkulus 2",
+     "sks": 3,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_Kalkulus2"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234301",
+     "nama": "Keamanan Informasi",
+     "sks": 3,
+     "nilai": 77,
+     "padanan_kb": [
+      "MK_KeamananInformasi"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234302",
+     "nama": "Perancangan dan Analisis Algoritma",
+     "sks": 3,
+     "nilai": 68,
+     "padanan_kb": [
+      "MK_PAA"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234303",
+     "nama": "Pemrograman Berorientasi Objek",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_PBO"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234304",
+     "nama": "Pembelajaran Mesin",
+     "sks": 4,
+     "nilai": null,
+     "padanan_kb": [
+      "MK_PembelajaranMesin"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234305",
+     "nama": "Kecerdasan Komputasional",
+     "sks": 4,
+     "nilai": 75,
+     "padanan_kb": []
+    },
+    {
+     "semester": 3,
+     "kode": "EA234306",
+     "nama": "Penambangan Data",
+     "sks": 4,
+     "nilai": 66,
+     "padanan_kb": [
+      "MK_DataMining"
+     ]
+    }
+   ],
+   "mata_kuliah_pilihan": [],
+   "pengambilan_gagal_sebelum_diulang": []
+  },
+  "D14": {
+   "nama": "Nabila Putri",
+   "prodi": "RKA",
+   "angkatan": 2023,
+   "semester_sekarang": 6,
+   "target_profesi": "P_DataScientist",
+   "target_profesi_nama": "Data Scientist",
+   "keterangan": "Pernah cuti 1 semester; 2 pilihan semester 5",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "EA234101",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 95,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234102",
+     "nama": "Dasar Pemrograman",
+     "sks": 3,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234103",
+     "nama": "Matematika Diskrit",
+     "sks": 2,
+     "nilai": 94,
+     "padanan_kb": [
+      "MK_MatematikaDiskrit"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234104",
+     "nama": "Sistem Operasi",
+     "sks": 3,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_SistemOperasi"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234105",
+     "nama": "Basis Data",
+     "sks": 3,
+     "nilai": 93,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EW234101",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 88,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234201",
+     "nama": "Probabilitas dan Statistik",
+     "sks": 3,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_ProbStat"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234202",
+     "nama": "Konsep Kecerdasan Artifisial",
+     "sks": 3,
+     "nilai": 92,
+     "padanan_kb": [
+      "MK_KonsepKA"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234203",
+     "nama": "Struktur Data",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234204",
+     "nama": "Jaringan Komputer",
+     "sks": 3,
+     "nilai": 91,
+     "padanan_kb": [
+      "MK_JaringanKomputer"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234205",
+     "nama": "Teori Graf",
+     "sks": 2,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_TeoriGraf"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "SM234201",
+     "nama": "Kalkulus 2",
+     "sks": 3,
+     "nilai": 88,
+     "padanan_kb": [
+      "MK_Kalkulus2"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234301",
+     "nama": "Keamanan Informasi",
+     "sks": 3,
+     "nilai": 90,
+     "padanan_kb": [
+      "MK_KeamananInformasi"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234302",
+     "nama": "Perancangan dan Analisis Algoritma",
+     "sks": 3,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_PAA"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234303",
+     "nama": "Pemrograman Berorientasi Objek",
+     "sks": 3,
+     "nilai": 89,
+     "padanan_kb": [
+      "MK_PBO"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234304",
+     "nama": "Pembelajaran Mesin",
+     "sks": 4,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_PembelajaranMesin"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234305",
+     "nama": "Kecerdasan Komputasional",
+     "sks": 4,
+     "nilai": 88,
+     "padanan_kb": []
+    },
+    {
+     "semester": 3,
+     "kode": "EA234306",
+     "nama": "Penambangan Data",
+     "sks": 4,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_DataMining"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EA234401",
+     "nama": "Konsep Pengembangan dan Perancangan Perangkat Lunak",
+     "sks": 3,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_KPPL",
+      "MK_PPL"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EA234402",
+     "nama": "Grafika Komputer",
+     "sks": 3,
+     "nilai": 87,
+     "padanan_kb": [
+      "MK_GrafikaKomputer"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EA234403",
+     "nama": "Interaksi Manusia dan Komputer",
+     "sks": 3,
+     "nilai": 95,
+     "padanan_kb": [
+      "MK_IMK"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EA234404",
+     "nama": "Pemrograman Web",
+     "sks": 3,
+     "nilai": 86,
+     "padanan_kb": [
+      "MK_PemrogramanWeb"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EA234405",
+     "nama": "Deep Learning",
+     "sks": 3,
+     "nilai": 94,
+     "padanan_kb": [
+      "MK_DeepLearning"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EA234406",
+     "nama": "Pengolahan Citra Digital",
+     "sks": 3,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_PCVK"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EA234501",
+     "nama": "Pemrosesan Bahasa Natural",
+     "sks": 3,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_TextMining"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EA234502",
+     "nama": "Pemodelan 3D",
+     "sks": 3,
+     "nilai": 93,
+     "padanan_kb": [
+      "MK_Animasi3D"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EA234503",
+     "nama": "Visi Komputer",
+     "sks": 3,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_PCVK"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EA234504",
+     "nama": "Gim Cerdas",
+     "sks": 3,
+     "nilai": 92,
+     "padanan_kb": [
+      "MK_GameCerdas"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EA234505",
+     "nama": "Realitas X",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_RealitasX"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EA234506",
+     "nama": "Visualisasi Informasi",
+     "sks": 3,
+     "nilai": 91,
+     "padanan_kb": []
+    }
+   ],
+   "mata_kuliah_pilihan": [
+    {
+     "id_kb": "MK_BigData",
+     "kode": "EF234712",
+     "nama": "Big Data",
+     "rmk": "MCI",
+     "nilai": 85
+    },
+    {
+     "id_kb": "MK_TeknikPeramalan",
+     "kode": "EF234611",
+     "nama": "Teknik Peramalan",
+     "rmk": "PKT",
+     "nilai": 83
+    }
+   ],
+   "pengambilan_gagal_sebelum_diulang": []
+  },
+  "D15": {
+   "nama": "Oktavian Fauzi",
+   "prodi": "RKA",
+   "angkatan": 2023,
+   "semester_sekarang": 7,
+   "target_profesi": "P_XRDeveloper",
+   "target_profesi_nama": "AR/VR (XR) Developer",
+   "keterangan": "Mengulang Grafika Komputer; 3 pilihan semester 5-6",
+   "riwayat_wajib_prodi": [
+    {
+     "semester": 1,
+     "kode": "EA234101",
+     "nama": "Aljabar Linier",
+     "sks": 3,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_AljabarLinier"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234102",
+     "nama": "Dasar Pemrograman",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_DasarPemrograman"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234103",
+     "nama": "Matematika Diskrit",
+     "sks": 2,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_MatematikaDiskrit"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234104",
+     "nama": "Sistem Operasi",
+     "sks": 3,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_SistemOperasi"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EA234105",
+     "nama": "Basis Data",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_SistemBasisData"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "EW234101",
+     "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+     "sks": 2,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_PTEIC"
+     ]
+    },
+    {
+     "semester": 1,
+     "kode": "SM234101",
+     "nama": "Kalkulus 1",
+     "sks": 3,
+     "nilai": 72,
+     "padanan_kb": [
+      "MK_Kalkulus1"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234201",
+     "nama": "Probabilitas dan Statistik",
+     "sks": 3,
+     "nilai": 74,
+     "padanan_kb": [
+      "MK_ProbStat"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234202",
+     "nama": "Konsep Kecerdasan Artifisial",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_KonsepKA"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234203",
+     "nama": "Struktur Data",
+     "sks": 3,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_StrukturData"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234204",
+     "nama": "Jaringan Komputer",
+     "sks": 3,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_JaringanKomputer"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "EA234205",
+     "nama": "Teori Graf",
+     "sks": 2,
+     "nilai": 72,
+     "padanan_kb": [
+      "MK_TeoriGraf"
+     ]
+    },
+    {
+     "semester": 2,
+     "kode": "SM234201",
+     "nama": "Kalkulus 2",
+     "sks": 3,
+     "nilai": 78,
+     "padanan_kb": [
+      "MK_Kalkulus2"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234301",
+     "nama": "Keamanan Informasi",
+     "sks": 3,
+     "nilai": 80,
+     "padanan_kb": [
+      "MK_KeamananInformasi"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234302",
+     "nama": "Perancangan dan Analisis Algoritma",
+     "sks": 3,
+     "nilai": 71,
+     "padanan_kb": [
+      "MK_PAA"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234303",
+     "nama": "Pemrograman Berorientasi Objek",
+     "sks": 3,
+     "nilai": 79,
+     "padanan_kb": [
+      "MK_PBO"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234304",
+     "nama": "Pembelajaran Mesin",
+     "sks": 4,
+     "nilai": 70,
+     "padanan_kb": [
+      "MK_PembelajaranMesin"
+     ]
+    },
+    {
+     "semester": 3,
+     "kode": "EA234305",
+     "nama": "Kecerdasan Komputasional",
+     "sks": 4,
+     "nilai": 78,
+     "padanan_kb": []
+    },
+    {
+     "semester": 3,
+     "kode": "EA234306",
+     "nama": "Penambangan Data",
+     "sks": 4,
+     "nilai": 69,
+     "padanan_kb": [
+      "MK_DataMining"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EA234401",
+     "nama": "Konsep Pengembangan dan Perancangan Perangkat Lunak",
+     "sks": 3,
+     "nilai": 69,
+     "padanan_kb": [
+      "MK_KPPL",
+      "MK_PPL"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EA234402",
+     "nama": "Grafika Komputer",
+     "sks": 3,
+     "nilai": 72,
+     "padanan_kb": [
+      "MK_GrafikaKomputer"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EA234403",
+     "nama": "Interaksi Manusia dan Komputer",
+     "sks": 3,
+     "nilai": 85,
+     "padanan_kb": [
+      "MK_IMK"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EA234404",
+     "nama": "Pemrograman Web",
+     "sks": 3,
+     "nilai": 76,
+     "padanan_kb": [
+      "MK_PemrogramanWeb"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EA234405",
+     "nama": "Deep Learning",
+     "sks": 3,
+     "nilai": 84,
+     "padanan_kb": [
+      "MK_DeepLearning"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EA234406",
+     "nama": "Pengolahan Citra Digital",
+     "sks": 3,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_PCVK"
+     ]
+    },
+    {
+     "semester": 4,
+     "kode": "EA234501",
+     "nama": "Pemrosesan Bahasa Natural",
+     "sks": 3,
+     "nilai": 75,
+     "padanan_kb": [
+      "MK_TextMining"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EA234502",
+     "nama": "Pemodelan 3D",
+     "sks": 3,
+     "nilai": 83,
+     "padanan_kb": [
+      "MK_Animasi3D"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EA234503",
+     "nama": "Visi Komputer",
+     "sks": 3,
+     "nilai": 74,
+     "padanan_kb": [
+      "MK_PCVK"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EA234504",
+     "nama": "Gim Cerdas",
+     "sks": 3,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_GameCerdas"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EA234505",
+     "nama": "Realitas X",
+     "sks": 3,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_RealitasX"
+     ]
+    },
+    {
+     "semester": 5,
+     "kode": "EA234506",
+     "nama": "Visualisasi Informasi",
+     "sks": 3,
+     "nilai": 81,
+     "padanan_kb": []
+    },
+    {
+     "semester": 6,
+     "kode": "EA234601",
+     "nama": "Capstone Project",
+     "sks": 4,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_Capstone"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "EA234701",
+     "nama": "Etika Profesi",
+     "sks": 2,
+     "nilai": 70,
+     "padanan_kb": [
+      "MK_EtikaProfesi"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234913",
+     "nama": "Kewarganegaraan",
+     "sks": 2,
+     "nilai": 82,
+     "padanan_kb": [
+      "MK_Kewarganegaraan"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234914",
+     "nama": "Bahasa Inggris",
+     "sks": 2,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_BahasaInggris"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG234915",
+     "nama": "Kewirausahaan Berbasis Teknologi",
+     "sks": 2,
+     "nilai": 81,
+     "padanan_kb": [
+      "MK_Technopreneurship"
+     ]
+    },
+    {
+     "semester": 6,
+     "kode": "UG2349XX",
+     "nama": "Agama",
+     "sks": 2,
+     "nilai": 73,
+     "padanan_kb": [
+      "MK_Agama"
+     ]
+    }
+   ],
+   "mata_kuliah_pilihan": [
+    {
+     "id_kb": "MK_DesainUX",
+     "kode": "EF234614",
+     "nama": "Desain Pengalaman Pengguna",
+     "rmk": "GIGA",
+     "nilai": 80
+    },
+    {
+     "id_kb": "MK_GameEngine",
+     "kode": "EF234618",
+     "nama": "Game Engine",
+     "rmk": "GIGA",
+     "nilai": 78
+    },
+    {
+     "id_kb": "MK_AnalisisMultivariat",
+     "kode": "EF234708",
+     "nama": "Analisis Data Multivariat",
+     "rmk": "PKT",
+     "nilai": 74
+    }
+   ],
+   "pengambilan_gagal_sebelum_diulang": [
+    {
+     "kode": "EA234402",
+     "nilai": 50
+    }
+   ]
+  }
+ }
+}

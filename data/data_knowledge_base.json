@@ -1,0 +1,2947 @@
+{
+ "keterangan": "Data knowledge base Career Path Advisor Informatika ITS (S1 Teknik Informatika, Kurikulum 2023-2028). Sumber dan catatan verifikasi ada di docstring kb/data.py.",
+ "sumber": {
+  "S1": "Module Handbook Bachelor of Informatics Program ITS (Kurikulum S1 Teknik Informatika ITS 2023-2028)",
+  "S2": "Halaman Laboratorium Departemen Teknik Informatika ITS",
+  "S3": "SFIA 9 skills directory dan illustrative skills profiles",
+  "S4": "SKKNI Bidang Data Analitik (Kepmenaker 200/2021) dan SKKNI AI Subbidang Data Science (2020)",
+  "S5": "Snapshot lowongan kerja entry-level (LinkedIn, JobStreet, Glints)",
+  "INPUT": "Data riwayat studi yang dimasukkan pengguna (mahasiswa contoh/dummy)"
+ },
+ "batas_lulus": 56.0,
+ "rmk": {
+  "RPL": "Rekayasa Perangkat Lunak",
+  "KBJ": "Komputasi Berbasis Jaringan",
+  "KCV": "Komputasi Cerdas dan Visi",
+  "TJKSC": "Teknologi Jaringan dan Keamanan Siber Cerdas",
+  "GIGA": "Grafika, Interaksi, Gim dan Analitik",
+  "AP": "Algoritma dan Pemrograman",
+  "MCI": "Manajemen Cerdas Informasi",
+  "PKT": "Pemodelan dan Komputasi Terapan"
+ },
+ "kompetensi": {
+  "K_Kalkulus": "Kalkulus",
+  "K_AljabarLinier": "Aljabar linier",
+  "K_MatematikaDiskrit": "Matematika diskrit dan teori graf",
+  "K_TeoriKomputasi": "Teori komputasi dan otomata",
+  "K_Statistika": "Probabilitas dan statistika",
+  "K_KomputasiNumerik": "Komputasi numerik",
+  "K_ArsitekturKomputer": "Sistem digital dan organisasi komputer",
+  "K_PemrogramanDasar": "Pemrograman dasar",
+  "K_StrukturData": "Struktur data",
+  "K_OOP": "Pemrograman berorientasi objek",
+  "K_AnalisisAlgoritma": "Perancangan dan analisis algoritma",
+  "K_AlgoritmaLanjut": "Pemecahan masalah algoritmik lanjut",
+  "K_PengolahanSinyal": "Pemrograman pengolahan sinyal",
+  "K_KomputasiKuantum": "Komputasi kuantum",
+  "K_ProsesPL": "Proses dan siklus pengembangan perangkat lunak",
+  "K_DesainPL": "Perancangan perangkat lunak dan design pattern",
+  "K_RekayasaKebutuhan": "Rekayasa kebutuhan",
+  "K_ManajemenProyekPL": "Manajemen proyek perangkat lunak",
+  "K_PengujianPL": "Pengujian dan penjaminan kualitas perangkat lunak",
+  "K_ArsitekturPL": "Arsitektur dan evolusi perangkat lunak",
+  "K_PengembanganWeb": "Pengembangan web",
+  "K_Framework": "Pemrograman berbasis kerangka kerja (MVC)",
+  "K_PengembanganMobile": "Pengembangan aplikasi perangkat bergerak",
+  "K_API": "Pemrograman antarmuka (API, integrasi layanan)",
+  "K_BasisData": "Desain dan query basis data",
+  "K_AdministrasiBasisData": "Manajemen dan administrasi basis data",
+  "K_KecerdasanArtifisial": "Kecerdasan artifisial",
+  "K_MachineLearning": "Machine learning",
+  "K_DeepLearning": "Deep learning",
+  "K_DataMining": "Data mining",
+  "K_VisiKomputer": "Pengolahan citra dan visi komputer",
+  "K_NLP": "Text mining dan pemrosesan bahasa",
+  "K_Robotika": "Robotika",
+  "K_RekayasaPengetahuan": "Rekayasa pengetahuan",
+  "K_BigData": "Big data",
+  "K_AnalisisDataLanjut": "Analisis data multivariat dan sains data terapan",
+  "K_Peramalan": "Teknik peramalan",
+  "K_SistemEnterprise": "Sistem enterprise dan proses bisnis",
+  "K_TataKelolaTI": "Tata kelola dan audit teknologi informasi",
+  "K_SIG": "Sistem informasi geografis",
+  "K_SistemOperasi": "Sistem operasi",
+  "K_JaringanKomputer": "Jaringan komputer",
+  "K_PemrogramanJaringan": "Pemrograman jaringan",
+  "K_RoutingInfrastruktur": "Routing dan infrastruktur antar jaringan",
+  "K_JaringanNirkabel": "Jaringan nirkabel dan komputasi bergerak",
+  "K_SistemTerdistribusi": "Sistem terdistribusi",
+  "K_KomputasiAwan": "Komputasi awan",
+  "K_IoT": "Internet of Things dan jaringan sensor",
+  "K_KeamananInformasi": "Keamanan informasi dan kriptografi",
+  "K_KeamananJaringan": "Keamanan jaringan",
+  "K_KeamananAplikasi": "Keamanan aplikasi",
+  "K_ForensikDigital": "Forensik digital",
+  "K_GrafikaKomputer": "Grafika komputer",
+  "K_Animasi3D": "Animasi komputer dan pemodelan 3D",
+  "K_PengembanganGame": "Pengembangan game",
+  "K_XR": "Realitas virtual, augmented, dan mixed (XR)",
+  "K_IMK": "Interaksi manusia dan komputer",
+  "K_UXDesign": "Desain pengalaman pengguna (UX)",
+  "K_PemodelanSimulasi": "Pemodelan dan simulasi",
+  "K_RisetOperasi": "Riset operasi dan optimasi"
+ },
+ "mata_kuliah": {
+  "MK_Kalkulus1": {
+   "kode": "SM234101",
+   "nama": "Kalkulus 1",
+   "sks": 3,
+   "semester": 1,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_Kalkulus"
+   ]
+  },
+  "MK_DasarPemrograman": {
+   "kode": "EF234101",
+   "nama": "Dasar Pemrograman",
+   "sks": 4,
+   "semester": 1,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_PemrogramanDasar"
+   ]
+  },
+  "MK_SistemDigital": {
+   "kode": "EF234102",
+   "nama": "Sistem Digital",
+   "sks": 3,
+   "semester": 1,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_ArsitekturKomputer"
+   ]
+  },
+  "MK_AljabarLinier": {
+   "kode": "EF234103",
+   "nama": "Aljabar Linier",
+   "sks": 3,
+   "semester": 1,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_AljabarLinier"
+   ]
+  },
+  "MK_SistemBasisData": {
+   "kode": "EF234104",
+   "nama": "Sistem Basis Data",
+   "sks": 4,
+   "semester": 1,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_BasisData"
+   ]
+  },
+  "MK_StrukturData": {
+   "kode": "EF234201",
+   "nama": "Struktur Data",
+   "sks": 4,
+   "semester": 2,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_DasarPemrograman"
+   ],
+   "mengajarkan": [
+    "K_StrukturData"
+   ]
+  },
+  "MK_SistemOperasi": {
+   "kode": "EF234202",
+   "nama": "Sistem Operasi",
+   "sks": 4,
+   "semester": 2,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_OrganisasiKomputer"
+   ],
+   "mengajarkan": [
+    "K_SistemOperasi"
+   ]
+  },
+  "MK_OrganisasiKomputer": {
+   "kode": "EF234203",
+   "nama": "Organisasi Komputer",
+   "sks": 3,
+   "semester": 2,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_SistemDigital"
+   ],
+   "mengajarkan": [
+    "K_ArsitekturKomputer"
+   ]
+  },
+  "MK_KomputasiNumerik": {
+   "kode": "EF234204",
+   "nama": "Komputasi Numerik",
+   "sks": 3,
+   "semester": 2,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_SistemDigital"
+   ],
+   "mengajarkan": [
+    "K_KomputasiNumerik"
+   ]
+  },
+  "MK_Kalkulus2": {
+   "kode": "SM234201",
+   "nama": "Kalkulus 2",
+   "sks": 3,
+   "semester": 2,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_Kalkulus1"
+   ],
+   "mengajarkan": [
+    "K_Kalkulus"
+   ]
+  },
+  "MK_PTEIC": {
+   "kode": "EW234201",
+   "nama": "Pengenalan Teknologi Elektro dan Informatika Cerdas",
+   "sks": 2,
+   "semester": 2,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": []
+  },
+  "MK_PemrogramanWeb": {
+   "kode": "EF234301",
+   "nama": "Pemrograman Web",
+   "sks": 3,
+   "semester": 3,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_SistemBasisData"
+   ],
+   "mengajarkan": [
+    "K_PengembanganWeb"
+   ]
+  },
+  "MK_PBO": {
+   "kode": "EF234302",
+   "nama": "Pemrograman Berorientasi Obyek",
+   "sks": 3,
+   "semester": 3,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_StrukturData"
+   ],
+   "mengajarkan": [
+    "K_OOP"
+   ]
+  },
+  "MK_JaringanKomputer": {
+   "kode": "EF234303",
+   "nama": "Jaringan Komputer",
+   "sks": 4,
+   "semester": 3,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_SistemOperasi"
+   ],
+   "mengajarkan": [
+    "K_JaringanKomputer"
+   ]
+  },
+  "MK_TeoriGraf": {
+   "kode": "EF234304",
+   "nama": "Teori Graf",
+   "sks": 3,
+   "semester": 3,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_Kalkulus2"
+   ],
+   "mengajarkan": [
+    "K_MatematikaDiskrit"
+   ]
+  },
+  "MK_MatematikaDiskrit": {
+   "kode": "EF234305",
+   "nama": "Matematika Diskrit",
+   "sks": 3,
+   "semester": 3,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_Kalkulus2"
+   ],
+   "mengajarkan": [
+    "K_MatematikaDiskrit"
+   ]
+  },
+  "MK_KonsepKA": {
+   "kode": "EK234201",
+   "nama": "Konsep Kecerdasan Artifisial",
+   "sks": 3,
+   "semester": 3,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_StrukturData"
+   ],
+   "mengajarkan": [
+    "K_KecerdasanArtifisial"
+   ]
+  },
+  "MK_KPPL": {
+   "kode": "EF234307",
+   "nama": "Konsep Pengembangan Perangkat Lunak",
+   "sks": 2,
+   "semester": 3,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_ProsesPL"
+   ]
+  },
+  "MK_PemrogramanJaringan": {
+   "kode": "EF234401",
+   "nama": "Pemrograman Jaringan",
+   "sks": 3,
+   "semester": 4,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_PemrogramanJaringan"
+   ]
+  },
+  "MK_ProbStat": {
+   "kode": "EF234402",
+   "nama": "Probabilitas dan Statistik",
+   "sks": 3,
+   "semester": 4,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_Kalkulus2"
+   ],
+   "mengajarkan": [
+    "K_Statistika"
+   ]
+  },
+  "MK_Otomata": {
+   "kode": "EF234403",
+   "nama": "Otomata",
+   "sks": 2,
+   "semester": 4,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_TeoriKomputasi"
+   ]
+  },
+  "MK_ManajemenBasisData": {
+   "kode": "EF234404",
+   "nama": "Manajemen Basis Data",
+   "sks": 3,
+   "semester": 4,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_SistemBasisData"
+   ],
+   "mengajarkan": [
+    "K_AdministrasiBasisData"
+   ]
+  },
+  "MK_PAA": {
+   "kode": "EF234405",
+   "nama": "Perancangan dan Analisis Algoritma",
+   "sks": 3,
+   "semester": 4,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_StrukturData",
+    "MK_MatematikaDiskrit"
+   ],
+   "mengajarkan": [
+    "K_AnalisisAlgoritma"
+   ]
+  },
+  "MK_PembelajaranMesin": {
+   "kode": "EF234406",
+   "nama": "Pembelajaran Mesin",
+   "sks": 3,
+   "semester": 4,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_KonsepKA"
+   ],
+   "mengajarkan": [
+    "K_MachineLearning"
+   ]
+  },
+  "MK_PPL": {
+   "kode": "ER234301",
+   "nama": "Perancangan Perangkat Lunak",
+   "sks": 3,
+   "semester": 4,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_PBO"
+   ],
+   "mengajarkan": [
+    "K_DesainPL"
+   ]
+  },
+  "MK_PBKK": {
+   "kode": "EF234501",
+   "nama": "Pemrograman Berbasis Kerangka Kerja",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_Framework",
+    "K_PengembanganWeb"
+   ]
+  },
+  "MK_KeamananInformasi": {
+   "kode": "EF234502",
+   "nama": "Keamanan Informasi",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_KeamananInformasi"
+   ]
+  },
+  "MK_PemodelanSimulasi": {
+   "kode": "EF234503",
+   "nama": "Pemodelan dan Simulasi",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_PemodelanSimulasi"
+   ]
+  },
+  "MK_GrafikaKomputer": {
+   "kode": "EF234504",
+   "nama": "Grafika Komputer",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_GrafikaKomputer"
+   ]
+  },
+  "MK_RSBP": {
+   "kode": "EF234505",
+   "nama": "Rekayasa Sistem Berbasis Pengetahuan",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_RekayasaPengetahuan"
+   ]
+  },
+  "MK_BahasaInggris": {
+   "kode": "UG234914",
+   "nama": "Bahasa Inggris",
+   "sks": 2,
+   "semester": 6,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": []
+  },
+  "MK_Technopreneurship": {
+   "kode": "UG234915",
+   "nama": "Technopreneurship",
+   "sks": 2,
+   "semester": 6,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": []
+  },
+  "MK_Agama": {
+   "kode": "UG23490X",
+   "nama": "Agama",
+   "sks": 2,
+   "semester": 6,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": []
+  },
+  "MK_Kewarganegaraan": {
+   "kode": "UG234913",
+   "nama": "Kewarganegaraan",
+   "sks": 2,
+   "semester": 6,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": []
+  },
+  "MK_PPB": {
+   "kode": "EF234601",
+   "nama": "Pemrograman Perangkat Bergerak",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_PengembanganMobile"
+   ]
+  },
+  "MK_IMK": {
+   "kode": "EF234602",
+   "nama": "Interaksi Manusia dan Komputer",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [
+    "MK_PPL"
+   ],
+   "mengajarkan": [
+    "K_IMK"
+   ]
+  },
+  "MK_Capstone": {
+   "kode": "EF234622",
+   "nama": "Capstone Project",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_ProsesPL"
+   ]
+  },
+  "MK_KerjaPraktik": {
+   "kode": "EF234603",
+   "nama": "Kerja Praktik",
+   "sks": 4,
+   "semester": 6,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": []
+  },
+  "MK_BahasaIndonesia": {
+   "kode": "UG234912",
+   "nama": "Bahasa Indonesia",
+   "sks": 2,
+   "semester": 7,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": []
+  },
+  "MK_Pancasila": {
+   "kode": "UG234911",
+   "nama": "Pancasila",
+   "sks": 2,
+   "semester": 7,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": []
+  },
+  "MK_ATTD": {
+   "kode": "UG234916",
+   "nama": "Aplikasi Teknologi dan Transformasi Digital",
+   "sks": 3,
+   "semester": 7,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": []
+  },
+  "MK_EtikaProfesi": {
+   "kode": "EF234701",
+   "nama": "Etika Profesi",
+   "sks": 2,
+   "semester": 7,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": []
+  },
+  "MK_ProposalTA": {
+   "kode": "EF234702",
+   "nama": "Proposal Tugas Akhir",
+   "sks": 2,
+   "semester": 7,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": []
+  },
+  "MK_TugasAkhir": {
+   "kode": "EF234801",
+   "nama": "Tugas Akhir",
+   "sks": 5,
+   "semester": 8,
+   "jenis": "wajib",
+   "rmk": null,
+   "prasyarat": [],
+   "mengajarkan": []
+  },
+  "MK_RekayasaKebutuhan": {
+   "kode": "ER234201",
+   "nama": "Rekayasa Kebutuhan",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "pilihan",
+   "rmk": "RPL",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_RekayasaKebutuhan"
+   ]
+  },
+  "MK_ManajemenProyekPL": {
+   "kode": "ER234504",
+   "nama": "Manajemen Proyek Perangkat Lunak",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "pilihan",
+   "rmk": "RPL",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_ManajemenProyekPL"
+   ]
+  },
+  "MK_PemrogramanAntarmuka": {
+   "kode": "EF234608",
+   "nama": "Pemrograman Berbasis Antarmuka",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "RPL",
+   "prasyarat": [
+    "MK_PemrogramanWeb"
+   ],
+   "mengajarkan": [
+    "K_API"
+   ]
+  },
+  "MK_KualitasPL": {
+   "kode": "ER234503",
+   "nama": "Kualitas Perangkat Lunak",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "RPL",
+   "prasyarat": [
+    "MK_PembelajaranMesin"
+   ],
+   "mengajarkan": [
+    "K_PengujianPL"
+   ]
+  },
+  "MK_KonstruksiPL": {
+   "kode": "ER234402",
+   "nama": "Konstruksi Perangkat Lunak",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "RPL",
+   "prasyarat": [
+    "MK_PembelajaranMesin"
+   ],
+   "mengajarkan": [
+    "K_PengujianPL",
+    "K_OOP"
+   ]
+  },
+  "MK_ArsitekturPL": {
+   "kode": "ER234403",
+   "nama": "Arsitektur Perangkat Lunak",
+   "sks": 3,
+   "semester": 7,
+   "jenis": "pilihan",
+   "rmk": "RPL",
+   "prasyarat": [
+    "MK_PPL"
+   ],
+   "mengajarkan": [
+    "K_ArsitekturPL"
+   ]
+  },
+  "MK_EvolusiPL": {
+   "kode": "ER234505",
+   "nama": "Evolusi Perangkat Lunak",
+   "sks": 3,
+   "semester": 7,
+   "jenis": "pilihan",
+   "rmk": "RPL",
+   "prasyarat": [
+    "MK_PPL"
+   ],
+   "mengajarkan": [
+    "K_ArsitekturPL"
+   ]
+  },
+  "MK_PCVK": {
+   "kode": "EF234517",
+   "nama": "Pengolahan Citra dan Visi Komputer",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "pilihan",
+   "rmk": "KCV",
+   "prasyarat": [
+    "MK_PembelajaranMesin"
+   ],
+   "mengajarkan": [
+    "K_VisiKomputer"
+   ]
+  },
+  "MK_DataMining": {
+   "kode": "EF234518",
+   "nama": "Data Mining",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "pilihan",
+   "rmk": "KCV",
+   "prasyarat": [
+    "MK_PembelajaranMesin"
+   ],
+   "mengajarkan": [
+    "K_DataMining"
+   ]
+  },
+  "MK_DeepLearning": {
+   "kode": "EF234619",
+   "nama": "Deep Learning",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "KCV",
+   "prasyarat": [
+    "MK_PembelajaranMesin"
+   ],
+   "mengajarkan": [
+    "K_DeepLearning"
+   ]
+  },
+  "MK_TextMining": {
+   "kode": "EK234501",
+   "nama": "Text Mining",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "KCV",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_NLP"
+   ]
+  },
+  "MK_Robotika": {
+   "kode": "EK234601",
+   "nama": "Robotika",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "KCV",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_Robotika"
+   ]
+  },
+  "MK_SistemEnterprise": {
+   "kode": "EF234513",
+   "nama": "Sistem Enterprise",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "pilihan",
+   "rmk": "MCI",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_SistemEnterprise"
+   ]
+  },
+  "MK_TataKelolaTI": {
+   "kode": "EF234514",
+   "nama": "Tata Kelola Teknologi Informasi",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "pilihan",
+   "rmk": "MCI",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_TataKelolaTI"
+   ]
+  },
+  "MK_AuditSistem": {
+   "kode": "EF234615",
+   "nama": "Audit Sistem",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "MCI",
+   "prasyarat": [
+    "MK_ManajemenBasisData"
+   ],
+   "mengajarkan": [
+    "K_TataKelolaTI"
+   ]
+  },
+  "MK_BasisDataTerdistribusi": {
+   "kode": "EF234616",
+   "nama": "Basis Data Terdistribusi",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "MCI",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_SistemTerdistribusi",
+    "K_AdministrasiBasisData"
+   ]
+  },
+  "MK_SIG": {
+   "kode": "EF234617",
+   "nama": "Sistem Informasi Geografis",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "MCI",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_SIG"
+   ]
+  },
+  "MK_BigData": {
+   "kode": "EF234712",
+   "nama": "Big Data",
+   "sks": 3,
+   "semester": 7,
+   "jenis": "pilihan",
+   "rmk": "MCI",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_BigData"
+   ]
+  },
+  "MK_TeknologiAntarJaringan": {
+   "kode": "EF234506",
+   "nama": "Teknologi Antar Jaringan",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "pilihan",
+   "rmk": "TJKSC",
+   "prasyarat": [
+    "MK_JaringanKomputer"
+   ],
+   "mengajarkan": [
+    "K_RoutingInfrastruktur"
+   ]
+  },
+  "MK_JaringanNirkabel": {
+   "kode": "EF234507",
+   "nama": "Jaringan Nirkabel",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "pilihan",
+   "rmk": "TJKSC",
+   "prasyarat": [
+    "MK_JaringanKomputer"
+   ],
+   "mengajarkan": [
+    "K_JaringanNirkabel"
+   ]
+  },
+  "MK_KeamananJaringan": {
+   "kode": "EF234606",
+   "nama": "Keamanan Jaringan",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "TJKSC",
+   "prasyarat": [
+    "MK_JaringanKomputer"
+   ],
+   "mengajarkan": [
+    "K_KeamananJaringan"
+   ]
+  },
+  "MK_KeamananAplikasi": {
+   "kode": "EF234607",
+   "nama": "Keamanan Aplikasi",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "TJKSC",
+   "prasyarat": [
+    "MK_OrganisasiKomputer",
+    "MK_SistemOperasi"
+   ],
+   "mengajarkan": [
+    "K_KeamananAplikasi"
+   ]
+  },
+  "MK_ForensikDigital": {
+   "kode": "EF234705",
+   "nama": "Forensik Digital",
+   "sks": 3,
+   "semester": 7,
+   "jenis": "pilihan",
+   "rmk": "TJKSC",
+   "prasyarat": [
+    "MK_PemrogramanJaringan"
+   ],
+   "mengajarkan": [
+    "K_ForensikDigital"
+   ]
+  },
+  "MK_SistemTerdistribusi": {
+   "kode": "EF234508",
+   "nama": "Sistem Terdistribusi",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "pilihan",
+   "rmk": "KBJ",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_SistemTerdistribusi"
+   ]
+  },
+  "MK_KomputasiBergerak": {
+   "kode": "EF234604",
+   "nama": "Komputasi Bergerak",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "KBJ",
+   "prasyarat": [
+    "MK_JaringanKomputer"
+   ],
+   "mengajarkan": [
+    "K_JaringanNirkabel"
+   ]
+  },
+  "MK_KomputasiPervasif": {
+   "kode": "EF234605",
+   "nama": "Komputasi Pervasif dan Jaringan Sensor",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "KBJ",
+   "prasyarat": [
+    "MK_JaringanKomputer"
+   ],
+   "mengajarkan": [
+    "K_IoT"
+   ]
+  },
+  "MK_TeknologiIoT": {
+   "kode": "EF234703",
+   "nama": "Teknologi IoT",
+   "sks": 3,
+   "semester": 7,
+   "jenis": "pilihan",
+   "rmk": "KBJ",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_IoT"
+   ]
+  },
+  "MK_KomputasiAwan": {
+   "kode": "EF234704",
+   "nama": "Komputasi Awan",
+   "sks": 3,
+   "semester": 7,
+   "jenis": "pilihan",
+   "rmk": "KBJ",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_KomputasiAwan"
+   ]
+  },
+  "MK_TeknikPengembanganGame": {
+   "kode": "EF234511",
+   "nama": "Teknik Pengembangan Game",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "pilihan",
+   "rmk": "GIGA",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_PengembanganGame"
+   ]
+  },
+  "MK_Animasi3D": {
+   "kode": "EF234612",
+   "nama": "Animasi Komputer dan Pemodelan 3D",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "GIGA",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_Animasi3D"
+   ]
+  },
+  "MK_GameEdukasi": {
+   "kode": "EF234613",
+   "nama": "Game Edukasi dan Simulasi",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "GIGA",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_PengembanganGame"
+   ]
+  },
+  "MK_DesainUX": {
+   "kode": "EF234614",
+   "nama": "Desain Pengalaman Pengguna",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "GIGA",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_UXDesign"
+   ]
+  },
+  "MK_GameEngine": {
+   "kode": "EF234618",
+   "nama": "Game Engine",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "GIGA",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_PengembanganGame"
+   ]
+  },
+  "MK_GameCerdas": {
+   "kode": "EF234710",
+   "nama": "Game Cerdas",
+   "sks": 3,
+   "semester": 7,
+   "jenis": "pilihan",
+   "rmk": "GIGA",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_PengembanganGame",
+    "K_KecerdasanArtifisial"
+   ]
+  },
+  "MK_RealitasX": {
+   "kode": "EF234711",
+   "nama": "Realitas X",
+   "sks": 3,
+   "semester": 7,
+   "jenis": "pilihan",
+   "rmk": "GIGA",
+   "prasyarat": [
+    "MK_GrafikaKomputer"
+   ],
+   "mengajarkan": [
+    "K_XR"
+   ]
+  },
+  "MK_PemrogramanKompetitif": {
+   "kode": "EF234509",
+   "nama": "Pemrograman Kompetitif",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "pilihan",
+   "rmk": "AP",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_AlgoritmaLanjut"
+   ]
+  },
+  "MK_PengolahanSinyal": {
+   "kode": "EF234706",
+   "nama": "Pemrograman Pengolahan Sinyal",
+   "sks": 3,
+   "semester": 7,
+   "jenis": "pilihan",
+   "rmk": "AP",
+   "prasyarat": [
+    "MK_PAA"
+   ],
+   "mengajarkan": [
+    "K_PengolahanSinyal"
+   ]
+  },
+  "MK_KomputasiKuantum": {
+   "kode": "EF234713",
+   "nama": "Komputasi Kuantum",
+   "sks": 3,
+   "semester": 7,
+   "jenis": "pilihan",
+   "rmk": "AP",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_KomputasiKuantum"
+   ]
+  },
+  "MK_RisetOperasi": {
+   "kode": "EF234510",
+   "nama": "Riset Operasi",
+   "sks": 3,
+   "semester": 5,
+   "jenis": "pilihan",
+   "rmk": "PKT",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_RisetOperasi"
+   ]
+  },
+  "MK_SimulasiSistemDinamik": {
+   "kode": "EF234609",
+   "nama": "Simulasi Sistem Dinamik",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "PKT",
+   "prasyarat": [
+    "MK_PemodelanSimulasi"
+   ],
+   "mengajarkan": [
+    "K_PemodelanSimulasi"
+   ]
+  },
+  "MK_SimulasiBerbasisAgen": {
+   "kode": "EF234610",
+   "nama": "Simulasi Berbasis Agen",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "PKT",
+   "prasyarat": [
+    "MK_PemodelanSimulasi"
+   ],
+   "mengajarkan": [
+    "K_PemodelanSimulasi"
+   ]
+  },
+  "MK_TeknikPeramalan": {
+   "kode": "EF234611",
+   "nama": "Teknik Peramalan",
+   "sks": 3,
+   "semester": 6,
+   "jenis": "pilihan",
+   "rmk": "PKT",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_Peramalan"
+   ]
+  },
+  "MK_PemrogramanSainsData": {
+   "kode": "EF234707",
+   "nama": "Pemrograman Sains Data Terapan",
+   "sks": 3,
+   "semester": 7,
+   "jenis": "pilihan",
+   "rmk": "PKT",
+   "prasyarat": [],
+   "mengajarkan": [
+    "K_AnalisisDataLanjut"
+   ]
+  },
+  "MK_AnalisisMultivariat": {
+   "kode": "EF234708",
+   "nama": "Analisis Data Multivariat",
+   "sks": 3,
+   "semester": 7,
+   "jenis": "pilihan",
+   "rmk": "PKT",
+   "prasyarat": [
+    "MK_ProbStat"
+   ],
+   "mengajarkan": [
+    "K_AnalisisDataLanjut"
+   ]
+  },
+  "MK_SimulasiBerorientasiObjek": {
+   "kode": "EF234709",
+   "nama": "Simulasi Berorientasi Obyek",
+   "sks": 3,
+   "semester": 7,
+   "jenis": "pilihan",
+   "rmk": "PKT",
+   "prasyarat": [
+    "MK_PemodelanSimulasi"
+   ],
+   "mengajarkan": [
+    "K_PemodelanSimulasi"
+   ]
+  }
+ },
+ "profesi": {
+  "P_BackendEngineer": {
+   "nama": "Backend Software Engineer",
+   "rumpun_terdekat": "RPL",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_OOP",
+    "K_BasisData",
+    "K_API",
+    "K_Framework"
+   ],
+   "kompetensi_pendukung": [
+    "K_SistemTerdistribusi",
+    "K_KomputasiAwan",
+    "K_PengujianPL",
+    "K_AnalisisAlgoritma"
+   ]
+  },
+  "P_FrontendDeveloper": {
+   "nama": "Frontend Web Developer",
+   "rumpun_terdekat": "RPL",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_PengembanganWeb",
+    "K_Framework",
+    "K_UXDesign"
+   ],
+   "kompetensi_pendukung": [
+    "K_IMK",
+    "K_API",
+    "K_PengujianPL"
+   ]
+  },
+  "P_MobileDeveloper": {
+   "nama": "Mobile App Developer",
+   "rumpun_terdekat": "RPL",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_PengembanganMobile",
+    "K_OOP",
+    "K_API"
+   ],
+   "kompetensi_pendukung": [
+    "K_UXDesign",
+    "K_JaringanNirkabel",
+    "K_PengujianPL"
+   ]
+  },
+  "P_QAEngineer": {
+   "nama": "Software QA Engineer",
+   "rumpun_terdekat": "RPL",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_PengujianPL",
+    "K_RekayasaKebutuhan",
+    "K_ProsesPL"
+   ],
+   "kompetensi_pendukung": [
+    "K_KeamananAplikasi",
+    "K_ArsitekturPL",
+    "K_PengembanganWeb"
+   ]
+  },
+  "P_SystemAnalyst": {
+   "nama": "System Analyst",
+   "rumpun_terdekat": "RPL",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_RekayasaKebutuhan",
+    "K_DesainPL",
+    "K_SistemEnterprise"
+   ],
+   "kompetensi_pendukung": [
+    "K_ManajemenProyekPL",
+    "K_BasisData",
+    "K_UXDesign"
+   ]
+  },
+  "P_ITProjectManager": {
+   "nama": "IT Project Manager",
+   "rumpun_terdekat": "RPL",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_ManajemenProyekPL",
+    "K_RekayasaKebutuhan",
+    "K_ProsesPL"
+   ],
+   "kompetensi_pendukung": [
+    "K_TataKelolaTI",
+    "K_UXDesign"
+   ]
+  },
+  "P_DataScientist": {
+   "nama": "Data Scientist",
+   "rumpun_terdekat": "KCV",
+   "sumber": "S3; S4",
+   "kompetensi_inti": [
+    "K_Statistika",
+    "K_MachineLearning",
+    "K_DataMining",
+    "K_PemrogramanDasar"
+   ],
+   "kompetensi_pendukung": [
+    "K_DeepLearning",
+    "K_AnalisisDataLanjut",
+    "K_BigData",
+    "K_NLP"
+   ]
+  },
+  "P_MLEngineer": {
+   "nama": "Machine Learning Engineer",
+   "rumpun_terdekat": "KCV",
+   "sumber": "S3; S4",
+   "kompetensi_inti": [
+    "K_MachineLearning",
+    "K_DeepLearning",
+    "K_AljabarLinier",
+    "K_OOP"
+   ],
+   "kompetensi_pendukung": [
+    "K_KomputasiAwan",
+    "K_BigData",
+    "K_API"
+   ]
+  },
+  "P_CVEngineer": {
+   "nama": "Computer Vision Engineer",
+   "rumpun_terdekat": "KCV",
+   "sumber": "S3; S4",
+   "kompetensi_inti": [
+    "K_VisiKomputer",
+    "K_DeepLearning",
+    "K_AljabarLinier"
+   ],
+   "kompetensi_pendukung": [
+    "K_PengolahanSinyal",
+    "K_Robotika",
+    "K_MachineLearning"
+   ]
+  },
+  "P_NLPEngineer": {
+   "nama": "NLP Engineer",
+   "rumpun_terdekat": "KCV",
+   "sumber": "S3; S4",
+   "kompetensi_inti": [
+    "K_NLP",
+    "K_MachineLearning",
+    "K_DeepLearning"
+   ],
+   "kompetensi_pendukung": [
+    "K_DataMining",
+    "K_Statistika",
+    "K_BigData"
+   ]
+  },
+  "P_DataAnalyst": {
+   "nama": "Data / BI Analyst",
+   "rumpun_terdekat": "MCI",
+   "sumber": "S3; S4",
+   "kompetensi_inti": [
+    "K_Statistika",
+    "K_BasisData",
+    "K_AnalisisDataLanjut"
+   ],
+   "kompetensi_pendukung": [
+    "K_DataMining",
+    "K_SistemEnterprise",
+    "K_Peramalan"
+   ]
+  },
+  "P_DataEngineer": {
+   "nama": "Data Engineer",
+   "rumpun_terdekat": "MCI",
+   "sumber": "S3; S4",
+   "kompetensi_inti": [
+    "K_BigData",
+    "K_BasisData",
+    "K_SistemTerdistribusi",
+    "K_AdministrasiBasisData"
+   ],
+   "kompetensi_pendukung": [
+    "K_KomputasiAwan",
+    "K_PemrogramanDasar",
+    "K_DataMining"
+   ]
+  },
+  "P_DBA": {
+   "nama": "Database Administrator",
+   "rumpun_terdekat": "MCI",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_AdministrasiBasisData",
+    "K_BasisData",
+    "K_SistemOperasi"
+   ],
+   "kompetensi_pendukung": [
+    "K_SistemTerdistribusi",
+    "K_KeamananInformasi",
+    "K_KomputasiAwan"
+   ]
+  },
+  "P_ITAuditor": {
+   "nama": "IT Governance and Audit Specialist",
+   "rumpun_terdekat": "MCI",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_TataKelolaTI",
+    "K_SistemEnterprise",
+    "K_KeamananInformasi"
+   ],
+   "kompetensi_pendukung": [
+    "K_AdministrasiBasisData",
+    "K_ManajemenProyekPL"
+   ]
+  },
+  "P_GISAnalyst": {
+   "nama": "GIS Analyst",
+   "rumpun_terdekat": "MCI",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_SIG",
+    "K_BasisData",
+    "K_AnalisisDataLanjut"
+   ],
+   "kompetensi_pendukung": [
+    "K_PemrogramanDasar",
+    "K_PengembanganWeb"
+   ]
+  },
+  "P_NetworkEngineer": {
+   "nama": "Network Engineer",
+   "rumpun_terdekat": "TJKSC",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_JaringanKomputer",
+    "K_RoutingInfrastruktur",
+    "K_JaringanNirkabel",
+    "K_SistemOperasi"
+   ],
+   "kompetensi_pendukung": [
+    "K_KeamananJaringan",
+    "K_PemrogramanJaringan",
+    "K_IoT"
+   ]
+  },
+  "P_SecurityEngineer": {
+   "nama": "Cyber Security Engineer",
+   "rumpun_terdekat": "TJKSC",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_KeamananInformasi",
+    "K_KeamananJaringan",
+    "K_KeamananAplikasi",
+    "K_JaringanKomputer"
+   ],
+   "kompetensi_pendukung": [
+    "K_ForensikDigital",
+    "K_SistemOperasi",
+    "K_ArsitekturKomputer"
+   ]
+  },
+  "P_ForensicAnalyst": {
+   "nama": "Digital Forensic Analyst",
+   "rumpun_terdekat": "TJKSC",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_ForensikDigital",
+    "K_KeamananInformasi",
+    "K_PemrogramanJaringan"
+   ],
+   "kompetensi_pendukung": [
+    "K_KeamananJaringan",
+    "K_SistemOperasi",
+    "K_BasisData"
+   ]
+  },
+  "P_CloudEngineer": {
+   "nama": "Cloud / DevOps Engineer",
+   "rumpun_terdekat": "KBJ",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_KomputasiAwan",
+    "K_SistemTerdistribusi",
+    "K_SistemOperasi",
+    "K_JaringanKomputer"
+   ],
+   "kompetensi_pendukung": [
+    "K_ProsesPL",
+    "K_KeamananAplikasi",
+    "K_API"
+   ]
+  },
+  "P_IoTEngineer": {
+   "nama": "IoT Engineer",
+   "rumpun_terdekat": "KBJ",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_IoT",
+    "K_JaringanNirkabel",
+    "K_ArsitekturKomputer"
+   ],
+   "kompetensi_pendukung": [
+    "K_PemrogramanJaringan",
+    "K_KomputasiAwan",
+    "K_PengolahanSinyal"
+   ]
+  },
+  "P_GameDeveloper": {
+   "nama": "Game Developer",
+   "rumpun_terdekat": "GIGA",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_PengembanganGame",
+    "K_GrafikaKomputer",
+    "K_OOP"
+   ],
+   "kompetensi_pendukung": [
+    "K_Animasi3D",
+    "K_KecerdasanArtifisial",
+    "K_AljabarLinier"
+   ]
+  },
+  "P_UIUXDesigner": {
+   "nama": "UI/UX Designer",
+   "rumpun_terdekat": "GIGA",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_UXDesign",
+    "K_IMK"
+   ],
+   "kompetensi_pendukung": [
+    "K_PengembanganWeb",
+    "K_RekayasaKebutuhan"
+   ]
+  },
+  "P_XRDeveloper": {
+   "nama": "AR/VR (XR) Developer",
+   "rumpun_terdekat": "GIGA",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_XR",
+    "K_GrafikaKomputer",
+    "K_Animasi3D"
+   ],
+   "kompetensi_pendukung": [
+    "K_PengembanganGame",
+    "K_IMK",
+    "K_AljabarLinier"
+   ]
+  },
+  "P_AlgorithmEngineer": {
+   "nama": "Algorithm Engineer",
+   "rumpun_terdekat": "AP",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_AlgoritmaLanjut",
+    "K_AnalisisAlgoritma",
+    "K_StrukturData",
+    "K_MatematikaDiskrit"
+   ],
+   "kompetensi_pendukung": [
+    "K_PengolahanSinyal",
+    "K_KomputasiKuantum",
+    "K_TeoriKomputasi"
+   ]
+  },
+  "P_OptimizationAnalyst": {
+   "nama": "Simulation and Optimization Analyst",
+   "rumpun_terdekat": "PKT",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_RisetOperasi",
+    "K_PemodelanSimulasi",
+    "K_Statistika"
+   ],
+   "kompetensi_pendukung": [
+    "K_Peramalan",
+    "K_KomputasiNumerik",
+    "K_AnalisisDataLanjut"
+   ]
+  },
+  "P_ForecastingAnalyst": {
+   "nama": "Quantitative / Forecasting Analyst",
+   "rumpun_terdekat": "PKT",
+   "sumber": "S3",
+   "kompetensi_inti": [
+    "K_Peramalan",
+    "K_Statistika",
+    "K_AnalisisDataLanjut"
+   ],
+   "kompetensi_pendukung": [
+    "K_MachineLearning",
+    "K_KomputasiNumerik"
+   ]
+  }
+ },
+ "mahasiswa_contoh": {
+  "M01": {
+   "nama": "Andi",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester": 7,
+   "target_profesi": "P_DataScientist",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 82,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84,
+    "MK_PemrogramanJaringan": 79,
+    "MK_ProbStat": 80,
+    "MK_Otomata": 73,
+    "MK_ManajemenBasisData": 82,
+    "MK_PAA": 77,
+    "MK_PembelajaranMesin": 83,
+    "MK_PPL": 81,
+    "MK_PBKK": 86,
+    "MK_KeamananInformasi": 79,
+    "MK_PemodelanSimulasi": 78,
+    "MK_GrafikaKomputer": 80,
+    "MK_RSBP": 84,
+    "MK_BahasaInggris": 85,
+    "MK_Technopreneurship": 82,
+    "MK_Agama": 88,
+    "MK_Kewarganegaraan": 84,
+    "MK_PPB": 80,
+    "MK_IMK": 83,
+    "MK_Capstone": 85,
+    "MK_KerjaPraktik": 87,
+    "MK_DataMining": 84,
+    "MK_DeepLearning": 80
+   },
+   "keterangan": "Skenario 1: kecocokan profesi Data Scientist"
+  },
+  "M02": {
+   "nama": "Bunga",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester": 7,
+   "target_profesi": "P_SecurityEngineer",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 82,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84,
+    "MK_PemrogramanJaringan": 79,
+    "MK_ProbStat": 80,
+    "MK_Otomata": 73,
+    "MK_ManajemenBasisData": 82,
+    "MK_PAA": 77,
+    "MK_PembelajaranMesin": 83,
+    "MK_PPL": 81,
+    "MK_PBKK": 86,
+    "MK_KeamananInformasi": 79,
+    "MK_PemodelanSimulasi": 78,
+    "MK_GrafikaKomputer": 80,
+    "MK_RSBP": 84,
+    "MK_BahasaInggris": 85,
+    "MK_Technopreneurship": 82,
+    "MK_Agama": 88,
+    "MK_Kewarganegaraan": 84,
+    "MK_PPB": 80,
+    "MK_IMK": 83,
+    "MK_Capstone": 85,
+    "MK_KerjaPraktik": 87,
+    "MK_TeknologiAntarJaringan": 77
+   },
+   "keterangan": "Skenario 2: kesenjangan Cyber Security Engineer dan rekomendasi RMK TJKSC"
+  },
+  "M03": {
+   "nama": "Citra",
+   "prodi": "TI",
+   "angkatan": 2024,
+   "semester": 4,
+   "target_profesi": "P_SecurityEngineer",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 82,
+    "MK_SistemOperasi": 45,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84
+   },
+   "keterangan": "Skenario 3: prasyarat berantai (Sistem Operasi tidak lulus, Jaringan Komputer belum bisa diambil)"
+  },
+  "M04": {
+   "nama": "Dimas",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester": 6,
+   "target_profesi": "P_DataScientist",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 82,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84,
+    "MK_PemrogramanJaringan": 79,
+    "MK_ProbStat": 80,
+    "MK_Otomata": 73,
+    "MK_ManajemenBasisData": 82,
+    "MK_PAA": 77,
+    "MK_PembelajaranMesin": null,
+    "MK_PPL": 81,
+    "MK_PBKK": 86,
+    "MK_KeamananInformasi": 79,
+    "MK_PemodelanSimulasi": 78,
+    "MK_GrafikaKomputer": 80,
+    "MK_RSBP": 84
+   },
+   "keterangan": "Skenario 4: nilai Pembelajaran Mesin belum diinput"
+  },
+  "M05": {
+   "nama": "Eka",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester": 7,
+   "target_profesi": "P_GameDeveloper",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 82,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84,
+    "MK_PemrogramanJaringan": 79,
+    "MK_ProbStat": 80,
+    "MK_Otomata": 73,
+    "MK_ManajemenBasisData": 82,
+    "MK_PAA": 77,
+    "MK_PembelajaranMesin": 83,
+    "MK_PPL": 81,
+    "MK_PBKK": 86,
+    "MK_KeamananInformasi": 79,
+    "MK_PemodelanSimulasi": 78,
+    "MK_GrafikaKomputer": 80,
+    "MK_RSBP": 84,
+    "MK_BahasaInggris": 85,
+    "MK_Technopreneurship": 82,
+    "MK_Agama": 88,
+    "MK_Kewarganegaraan": 84,
+    "MK_PPB": 80,
+    "MK_IMK": 83,
+    "MK_Capstone": 85,
+    "MK_KerjaPraktik": 87,
+    "MK_TeknikPengembanganGame": 88,
+    "MK_Animasi3D": 85,
+    "MK_GameEngine": 84
+   },
+   "keterangan": "Game Developer"
+  },
+  "M06": {
+   "nama": "Fajar",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester": 7,
+   "target_profesi": "P_FrontendDeveloper",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 82,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84,
+    "MK_PemrogramanJaringan": 79,
+    "MK_ProbStat": 80,
+    "MK_Otomata": 73,
+    "MK_ManajemenBasisData": 82,
+    "MK_PAA": 77,
+    "MK_PembelajaranMesin": 83,
+    "MK_PPL": 81,
+    "MK_PBKK": 86,
+    "MK_KeamananInformasi": 79,
+    "MK_PemodelanSimulasi": 78,
+    "MK_GrafikaKomputer": 80,
+    "MK_RSBP": 84,
+    "MK_BahasaInggris": 85,
+    "MK_Technopreneurship": 82,
+    "MK_Agama": 88,
+    "MK_Kewarganegaraan": 84,
+    "MK_PPB": 80,
+    "MK_IMK": 83,
+    "MK_Capstone": 85,
+    "MK_KerjaPraktik": 87,
+    "MK_DesainUX": 86,
+    "MK_RekayasaKebutuhan": 80
+   },
+   "keterangan": "Frontend Web Developer"
+  },
+  "M07": {
+   "nama": "Gita",
+   "prodi": "TI",
+   "angkatan": 2024,
+   "semester": 5,
+   "target_profesi": "P_BackendEngineer",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 82,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84,
+    "MK_PemrogramanJaringan": 79,
+    "MK_ProbStat": 80,
+    "MK_Otomata": 73,
+    "MK_ManajemenBasisData": 82,
+    "MK_PAA": 77,
+    "MK_PembelajaranMesin": 83,
+    "MK_PPL": 81
+   },
+   "keterangan": "Backend Engineer, belum mengambil mata kuliah pilihan"
+  },
+  "M08": {
+   "nama": "Hana",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester": 7,
+   "target_profesi": "P_MLEngineer",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 82,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84,
+    "MK_PemrogramanJaringan": 79,
+    "MK_ProbStat": 80,
+    "MK_Otomata": 73,
+    "MK_ManajemenBasisData": 82,
+    "MK_PAA": 77,
+    "MK_PembelajaranMesin": 83,
+    "MK_PPL": 81,
+    "MK_PBKK": 86,
+    "MK_KeamananInformasi": 79,
+    "MK_PemodelanSimulasi": 78,
+    "MK_GrafikaKomputer": 80,
+    "MK_RSBP": 84,
+    "MK_BahasaInggris": 85,
+    "MK_Technopreneurship": 82,
+    "MK_Agama": 88,
+    "MK_Kewarganegaraan": 84,
+    "MK_PPB": 80,
+    "MK_IMK": 83,
+    "MK_Capstone": 85,
+    "MK_KerjaPraktik": 87,
+    "MK_DeepLearning": 85,
+    "MK_PCVK": 80
+   },
+   "keterangan": "Machine Learning Engineer"
+  },
+  "M09": {
+   "nama": "Irfan",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester": 7,
+   "target_profesi": "P_DataAnalyst",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 82,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84,
+    "MK_PemrogramanJaringan": 79,
+    "MK_ProbStat": 80,
+    "MK_Otomata": 73,
+    "MK_ManajemenBasisData": 82,
+    "MK_PAA": 77,
+    "MK_PembelajaranMesin": 83,
+    "MK_PPL": 81,
+    "MK_PBKK": 86,
+    "MK_KeamananInformasi": 79,
+    "MK_PemodelanSimulasi": 78,
+    "MK_GrafikaKomputer": 80,
+    "MK_RSBP": 84,
+    "MK_BahasaInggris": 85,
+    "MK_Technopreneurship": 82,
+    "MK_Agama": 88,
+    "MK_Kewarganegaraan": 84,
+    "MK_PPB": 80,
+    "MK_IMK": 83,
+    "MK_Capstone": 85,
+    "MK_KerjaPraktik": 87,
+    "MK_SistemEnterprise": 79,
+    "MK_TeknikPeramalan": 81
+   },
+   "keterangan": "Data / BI Analyst"
+  },
+  "M10": {
+   "nama": "Joko",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester": 7,
+   "target_profesi": "P_CloudEngineer",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 82,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84,
+    "MK_PemrogramanJaringan": 79,
+    "MK_ProbStat": 80,
+    "MK_Otomata": 73,
+    "MK_ManajemenBasisData": 82,
+    "MK_PAA": 77,
+    "MK_PembelajaranMesin": 83,
+    "MK_PPL": 81,
+    "MK_PBKK": 86,
+    "MK_KeamananInformasi": 79,
+    "MK_PemodelanSimulasi": 78,
+    "MK_GrafikaKomputer": 80,
+    "MK_RSBP": 84,
+    "MK_BahasaInggris": 85,
+    "MK_Technopreneurship": 82,
+    "MK_Agama": 88,
+    "MK_Kewarganegaraan": 84,
+    "MK_PPB": 80,
+    "MK_IMK": 83,
+    "MK_Capstone": 85,
+    "MK_KerjaPraktik": 87,
+    "MK_SistemTerdistribusi": 82
+   },
+   "keterangan": "Cloud / DevOps Engineer"
+  },
+  "M11": {
+   "nama": "Kirana",
+   "prodi": "TI",
+   "angkatan": 2025,
+   "semester": 2,
+   "target_profesi": "P_BackendEngineer",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84
+   },
+   "keterangan": "Mahasiswa semester awal, banyak prasyarat belum ditempuh"
+  },
+  "M12": {
+   "nama": "Lukman",
+   "prodi": "TI",
+   "angkatan": 2024,
+   "semester": 4,
+   "target_profesi": "P_BackendEngineer",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 70,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84
+   },
+   "keterangan": "Mengulang Struktur Data (pengambilan pertama 45, kedua 70)"
+  },
+  "M13": {
+   "nama": "Maya",
+   "prodi": "TI",
+   "angkatan": 2024,
+   "semester": 4,
+   "target_profesi": "P_AlgorithmEngineer",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 40,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_MatematikaDiskrit": null,
+    "MK_TeoriGraf": 75,
+    "MK_PemrogramanWeb": 80,
+    "MK_KPPL": 82
+   },
+   "keterangan": "Konflik status: PAA punya satu prasyarat gagal (Struktur Data) dan satu nilai kosong (Matematika Diskrit)"
+  },
+  "M14": {
+   "nama": "Nadia",
+   "prodi": "TI",
+   "angkatan": 2022,
+   "semester": 8,
+   "target_profesi": "P_SecurityEngineer",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 82,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84,
+    "MK_PemrogramanJaringan": 79,
+    "MK_ProbStat": 80,
+    "MK_Otomata": 73,
+    "MK_ManajemenBasisData": 82,
+    "MK_PAA": 77,
+    "MK_PembelajaranMesin": 83,
+    "MK_PPL": 81,
+    "MK_PBKK": 86,
+    "MK_KeamananInformasi": 79,
+    "MK_PemodelanSimulasi": 78,
+    "MK_GrafikaKomputer": 80,
+    "MK_RSBP": 84,
+    "MK_BahasaInggris": 85,
+    "MK_Technopreneurship": 82,
+    "MK_Agama": 88,
+    "MK_Kewarganegaraan": 84,
+    "MK_PPB": 80,
+    "MK_IMK": 83,
+    "MK_Capstone": 85,
+    "MK_KerjaPraktik": 87,
+    "MK_BahasaIndonesia": 84,
+    "MK_Pancasila": 86,
+    "MK_ATTD": 82,
+    "MK_EtikaProfesi": 85,
+    "MK_ProposalTA": 80,
+    "MK_KeamananJaringan": 85,
+    "MK_KeamananAplikasi": 82,
+    "MK_ForensikDigital": 80,
+    "MK_TeknologiAntarJaringan": 78
+   },
+   "keterangan": "Cyber Security Engineer dengan kompetensi lengkap"
+  },
+  "M15": {
+   "nama": "Oscar",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester": 7,
+   "target_profesi": null,
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 82,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84,
+    "MK_PemrogramanJaringan": 79,
+    "MK_ProbStat": 80,
+    "MK_Otomata": 73,
+    "MK_ManajemenBasisData": 82,
+    "MK_PAA": 77,
+    "MK_PembelajaranMesin": 83,
+    "MK_PPL": 81,
+    "MK_PBKK": 86,
+    "MK_KeamananInformasi": 79,
+    "MK_PemodelanSimulasi": 78,
+    "MK_GrafikaKomputer": 80,
+    "MK_RSBP": 84,
+    "MK_BahasaInggris": 85,
+    "MK_Technopreneurship": 82,
+    "MK_Agama": 88,
+    "MK_Kewarganegaraan": 84,
+    "MK_PPB": 80,
+    "MK_IMK": 83,
+    "MK_Capstone": 85,
+    "MK_KerjaPraktik": 87
+   },
+   "keterangan": "Belum memilih target profesi"
+  },
+  "M16": {
+   "nama": "Putri",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester": 7,
+   "target_profesi": "P_OptimizationAnalyst",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 82,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84,
+    "MK_PemrogramanJaringan": 79,
+    "MK_ProbStat": 80,
+    "MK_Otomata": 73,
+    "MK_ManajemenBasisData": 82,
+    "MK_PAA": 77,
+    "MK_PembelajaranMesin": 83,
+    "MK_PPL": 81,
+    "MK_PBKK": 86,
+    "MK_KeamananInformasi": 79,
+    "MK_PemodelanSimulasi": 78,
+    "MK_GrafikaKomputer": 80,
+    "MK_RSBP": 84,
+    "MK_BahasaInggris": 85,
+    "MK_Technopreneurship": 82,
+    "MK_Agama": 88,
+    "MK_Kewarganegaraan": 84,
+    "MK_PPB": 80,
+    "MK_IMK": 83,
+    "MK_Capstone": 85,
+    "MK_KerjaPraktik": 87,
+    "MK_RisetOperasi": 85,
+    "MK_SimulasiSistemDinamik": 80
+   },
+   "keterangan": "Simulation and Optimization Analyst (RMK PKT)"
+  },
+  "M17": {
+   "nama": "Raka",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester": 7,
+   "target_profesi": "P_NetworkEngineer",
+   "riwayat_nilai": {
+    "MK_Kalkulus1": 78,
+    "MK_DasarPemrograman": 86,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_StrukturData": 82,
+    "MK_SistemOperasi": 75,
+    "MK_OrganisasiKomputer": 77,
+    "MK_KomputasiNumerik": 72,
+    "MK_Kalkulus2": 70,
+    "MK_PTEIC": 88,
+    "MK_PemrogramanWeb": 85,
+    "MK_PBO": 83,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 74,
+    "MK_MatematikaDiskrit": 76,
+    "MK_KonsepKA": 81,
+    "MK_KPPL": 84,
+    "MK_PemrogramanJaringan": 79,
+    "MK_ProbStat": 80,
+    "MK_Otomata": 73,
+    "MK_ManajemenBasisData": 82,
+    "MK_PAA": 77,
+    "MK_PembelajaranMesin": 83,
+    "MK_PPL": 81,
+    "MK_PBKK": 86,
+    "MK_KeamananInformasi": 79,
+    "MK_PemodelanSimulasi": 78,
+    "MK_GrafikaKomputer": 80,
+    "MK_RSBP": 84,
+    "MK_BahasaInggris": 85,
+    "MK_Technopreneurship": 82,
+    "MK_Agama": 88,
+    "MK_Kewarganegaraan": 84,
+    "MK_PPB": 80,
+    "MK_IMK": 83,
+    "MK_Capstone": 85,
+    "MK_KerjaPraktik": 87,
+    "MK_TeknologiAntarJaringan": 80,
+    "MK_JaringanNirkabel": 78
+   },
+   "keterangan": "Network Engineer (RMK TJKSC)"
+  },
+  "D01": {
+   "nama": "Aulia Rahma",
+   "prodi": "TI",
+   "angkatan": 2025,
+   "semester": 3,
+   "target_profesi": "P_DataScientist",
+   "riwayat_nilai": {
+    "MK_DasarPemrograman": 87,
+    "MK_SistemDigital": 78,
+    "MK_AljabarLinier": 86,
+    "MK_SistemBasisData": 94,
+    "MK_Kalkulus1": 81,
+    "MK_StrukturData": 93,
+    "MK_SistemOperasi": 84,
+    "MK_OrganisasiKomputer": 92,
+    "MK_KomputasiNumerik": 83,
+    "MK_PTEIC": 93,
+    "MK_Kalkulus2": 87
+   },
+   "keterangan": "Mahasiswa baru berprestasi; baru menyelesaikan 2 semester"
+  },
+  "D02": {
+   "nama": "Bima Prasetyo",
+   "prodi": "TI",
+   "angkatan": 2024,
+   "semester": 4,
+   "target_profesi": "P_BackendEngineer",
+   "riwayat_nilai": {
+    "MK_DasarPemrograman": 71,
+    "MK_SistemDigital": 62,
+    "MK_AljabarLinier": 70,
+    "MK_SistemBasisData": 78,
+    "MK_Kalkulus1": 65,
+    "MK_StrukturData": 77,
+    "MK_SistemOperasi": 68,
+    "MK_OrganisasiKomputer": 76,
+    "MK_KomputasiNumerik": 67,
+    "MK_PTEIC": 77,
+    "MK_Kalkulus2": 63,
+    "MK_PemrogramanWeb": 66,
+    "MK_PBO": 74,
+    "MK_JaringanKomputer": 65,
+    "MK_TeoriGraf": 73,
+    "MK_MatematikaDiskrit": 64,
+    "MK_KPPL": 63,
+    "MK_KonsepKA": 70
+   },
+   "keterangan": "Pernah cuti 1 semester; mengulang Kalkulus 2"
+  },
+  "D03": {
+   "nama": "Clara Anindya",
+   "prodi": "TI",
+   "angkatan": 2024,
+   "semester": 5,
+   "target_profesi": "P_UIUXDesigner",
+   "riwayat_nilai": {
+    "MK_DasarPemrograman": 81,
+    "MK_SistemDigital": 72,
+    "MK_AljabarLinier": 80,
+    "MK_SistemBasisData": 88,
+    "MK_Kalkulus1": 75,
+    "MK_StrukturData": 87,
+    "MK_SistemOperasi": 78,
+    "MK_OrganisasiKomputer": 86,
+    "MK_KomputasiNumerik": 77,
+    "MK_PTEIC": 87,
+    "MK_Kalkulus2": 81,
+    "MK_PemrogramanWeb": 76,
+    "MK_PBO": 84,
+    "MK_JaringanKomputer": 75,
+    "MK_TeoriGraf": 83,
+    "MK_MatematikaDiskrit": 74,
+    "MK_KPPL": 73,
+    "MK_KonsepKA": 80,
+    "MK_PemrogramanJaringan": 82,
+    "MK_ProbStat": 73,
+    "MK_Otomata": 50,
+    "MK_ManajemenBasisData": 72,
+    "MK_PAA": 80,
+    "MK_PembelajaranMesin": 88,
+    "MK_PPL": 83
+   },
+   "keterangan": "Otomata tidak lulus (tidak menjadi prasyarat mata kuliah lain)"
+  },
+  "D04": {
+   "nama": "Dewa Mahendra",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester": 6,
+   "target_profesi": "P_CloudEngineer",
+   "riwayat_nilai": {
+    "MK_DasarPemrograman": 77,
+    "MK_SistemDigital": 68,
+    "MK_AljabarLinier": 76,
+    "MK_SistemBasisData": 84,
+    "MK_Kalkulus1": 71,
+    "MK_StrukturData": 83,
+    "MK_SistemOperasi": 74,
+    "MK_OrganisasiKomputer": 82,
+    "MK_KomputasiNumerik": 73,
+    "MK_PTEIC": 83,
+    "MK_Kalkulus2": 77,
+    "MK_PemrogramanWeb": 72,
+    "MK_PBO": 80,
+    "MK_JaringanKomputer": 71,
+    "MK_TeoriGraf": 79,
+    "MK_MatematikaDiskrit": 70,
+    "MK_KPPL": 69,
+    "MK_KonsepKA": 76,
+    "MK_PemrogramanJaringan": 78,
+    "MK_ProbStat": 69,
+    "MK_Otomata": 77,
+    "MK_ManajemenBasisData": 68,
+    "MK_PAA": 76,
+    "MK_PembelajaranMesin": 84,
+    "MK_PPL": 79,
+    "MK_PBKK": 84,
+    "MK_KeamananInformasi": 75,
+    "MK_PemodelanSimulasi": 83,
+    "MK_GrafikaKomputer": 74,
+    "MK_RSBP": 82,
+    "MK_SistemTerdistribusi": 81,
+    "MK_TeknologiAntarJaringan": 74
+   },
+   "keterangan": "Pernah cuti 1 semester; sudah mengambil 2 pilihan semester 5"
+  },
+  "D05": {
+   "nama": "Elsa Wijaya",
+   "prodi": "TI",
+   "angkatan": 2023,
+   "semester": 7,
+   "target_profesi": "P_MLEngineer",
+   "riwayat_nilai": {
+    "MK_DasarPemrograman": 89,
+    "MK_SistemDigital": 80,
+    "MK_AljabarLinier": 88,
+    "MK_SistemBasisData": 96,
+    "MK_Kalkulus1": 83,
+    "MK_StrukturData": 95,
+    "MK_SistemOperasi": 86,
+    "MK_OrganisasiKomputer": 94,
+    "MK_KomputasiNumerik": 85,
+    "MK_PTEIC": 95,
+    "MK_Kalkulus2": 89,
+    "MK_PemrogramanWeb": 84,
+    "MK_PBO": 92,
+    "MK_JaringanKomputer": 83,
+    "MK_TeoriGraf": 91,
+    "MK_MatematikaDiskrit": 82,
+    "MK_KPPL": 81,
+    "MK_KonsepKA": 88,
+    "MK_PemrogramanJaringan": 90,
+    "MK_ProbStat": 81,
+    "MK_Otomata": 89,
+    "MK_ManajemenBasisData": 80,
+    "MK_PAA": 88,
+    "MK_PembelajaranMesin": 96,
+    "MK_PPL": 91,
+    "MK_PBKK": 96,
+    "MK_KeamananInformasi": 87,
+    "MK_PemodelanSimulasi": 95,
+    "MK_GrafikaKomputer": 86,
+    "MK_RSBP": 94,
+    "MK_PPB": 85,
+    "MK_IMK": 93,
+    "MK_KerjaPraktik": null,
+    "MK_Capstone": 90,
+    "MK_Agama": 93,
+    "MK_Kewarganegaraan": 93,
+    "MK_BahasaInggris": 84,
+    "MK_Technopreneurship": 92,
+    "MK_DataMining": 90,
+    "MK_PCVK": 86
+   },
+   "keterangan": "Nilai Kerja Praktik belum keluar"
+  },
+  "D06": {
+   "nama": "Farhan Hakim",
+   "prodi": "TI",
+   "angkatan": 2022,
+   "semester": 8,
+   "target_profesi": "P_GameDeveloper",
+   "riwayat_nilai": {
+    "MK_DasarPemrograman": 79,
+    "MK_SistemDigital": 70,
+    "MK_AljabarLinier": 78,
+    "MK_SistemBasisData": 86,
+    "MK_Kalkulus1": 73,
+    "MK_StrukturData": 85,
+    "MK_SistemOperasi": 76,
+    "MK_OrganisasiKomputer": 84,
+    "MK_KomputasiNumerik": 75,
+    "MK_PTEIC": 85,
+    "MK_Kalkulus2": 79,
+    "MK_PemrogramanWeb": 74,
+    "MK_PBO": 82,
+    "MK_JaringanKomputer": 73,
+    "MK_TeoriGraf": 81,
+    "MK_MatematikaDiskrit": 72,
+    "MK_KPPL": 71,
+    "MK_KonsepKA": 78,
+    "MK_PemrogramanJaringan": 80,
+    "MK_ProbStat": 71,
+    "MK_Otomata": 79,
+    "MK_ManajemenBasisData": 70,
+    "MK_PAA": 78,
+    "MK_PembelajaranMesin": 86,
+    "MK_PPL": 81,
+    "MK_PBKK": 86,
+    "MK_KeamananInformasi": 77,
+    "MK_PemodelanSimulasi": 85,
+    "MK_GrafikaKomputer": 76,
+    "MK_RSBP": 84,
+    "MK_PPB": 75,
+    "MK_IMK": 83,
+    "MK_KerjaPraktik": 74,
+    "MK_Capstone": 80,
+    "MK_Agama": 83,
+    "MK_Kewarganegaraan": 83,
+    "MK_BahasaInggris": 74,
+    "MK_Technopreneurship": 82,
+    "MK_EtikaProfesi": 81,
+    "MK_ProposalTA": 72,
+    "MK_Pancasila": 84,
+    "MK_BahasaIndonesia": 75,
+    "MK_ATTD": 73,
+    "MK_TeknikPengembanganGame": 86,
+    "MK_GameEngine": 88,
+    "MK_Animasi3D": 84,
+    "MK_RealitasX": 80
+   },
+   "keterangan": "Pernah cuti 1 semester; fokus rumpun GIGA"
+  },
+  "D07": {
+   "nama": "Gilang Saputra",
+   "prodi": "TI",
+   "angkatan": 2022,
+   "semester": 9,
+   "target_profesi": "P_NetworkEngineer",
+   "riwayat_nilai": {
+    "MK_DasarPemrograman": 69,
+    "MK_SistemDigital": 60,
+    "MK_AljabarLinier": 68,
+    "MK_SistemBasisData": 76,
+    "MK_Kalkulus1": 63,
+    "MK_StrukturData": 75,
+    "MK_SistemOperasi": 66,
+    "MK_OrganisasiKomputer": 74,
+    "MK_KomputasiNumerik": 65,
+    "MK_PTEIC": 75,
+    "MK_Kalkulus2": 69,
+    "MK_PemrogramanWeb": 64,
+    "MK_PBO": 72,
+    "MK_JaringanKomputer": 63,
+    "MK_TeoriGraf": 71,
+    "MK_MatematikaDiskrit": 62,
+    "MK_KPPL": 61,
+    "MK_KonsepKA": 68,
+    "MK_PemrogramanJaringan": 70,
+    "MK_ProbStat": 61,
+    "MK_Otomata": 69,
+    "MK_ManajemenBasisData": 60,
+    "MK_PAA": 68,
+    "MK_PembelajaranMesin": 76,
+    "MK_PPL": 71,
+    "MK_PBKK": 76,
+    "MK_KeamananInformasi": 67,
+    "MK_PemodelanSimulasi": 75,
+    "MK_GrafikaKomputer": 66,
+    "MK_RSBP": 74,
+    "MK_PPB": 65,
+    "MK_IMK": 73,
+    "MK_KerjaPraktik": 64,
+    "MK_Capstone": 70,
+    "MK_Agama": 73,
+    "MK_Kewarganegaraan": 73,
+    "MK_BahasaInggris": 64,
+    "MK_Technopreneurship": 72,
+    "MK_EtikaProfesi": 71,
+    "MK_ProposalTA": 62,
+    "MK_Pancasila": 74,
+    "MK_BahasaIndonesia": 65,
+    "MK_ATTD": 63,
+    "MK_TugasAkhir": 40,
+    "MK_TeknologiAntarJaringan": 76,
+    "MK_JaringanNirkabel": 72,
+    "MK_KeamananJaringan": 70,
+    "MK_KomputasiPervasif": 71
+   },
+   "keterangan": "Melewati masa studi normal; Tugas Akhir belum lulus"
+  },
+  "D08": {
+   "nama": "Hanif Ramadhan",
+   "prodi": "RPL",
+   "angkatan": 2025,
+   "semester": 3,
+   "target_profesi": "P_QAEngineer",
+   "riwayat_nilai": {
+    "MK_KPPL": 87,
+    "MK_DasarPemrograman": 78,
+    "MK_SistemDigital": 86,
+    "MK_OrganisasiKomputer": 86,
+    "MK_SistemBasisData": 77,
+    "MK_AljabarLinier": 85,
+    "MK_Kalkulus1": 74,
+    "MK_PTEIC": 78,
+    "MK_RekayasaKebutuhan": 76,
+    "MK_PBO": 84,
+    "MK_StrukturData": 75,
+    "MK_KomputasiNumerik": 83,
+    "MK_MatematikaDiskrit": 74
+   },
+   "keterangan": "Mahasiswa RPL tahun kedua"
+  },
+  "D09": {
+   "nama": "Intan Permata",
+   "prodi": "RPL",
+   "angkatan": 2024,
+   "semester": 5,
+   "target_profesi": "P_SystemAnalyst",
+   "riwayat_nilai": {
+    "MK_KPPL": 91,
+    "MK_DasarPemrograman": 82,
+    "MK_SistemDigital": 90,
+    "MK_OrganisasiKomputer": 90,
+    "MK_SistemBasisData": 81,
+    "MK_AljabarLinier": 89,
+    "MK_Kalkulus1": 78,
+    "MK_PTEIC": 82,
+    "MK_RekayasaKebutuhan": 80,
+    "MK_PBO": 88,
+    "MK_StrukturData": 79,
+    "MK_KomputasiNumerik": 87,
+    "MK_MatematikaDiskrit": 78,
+    "MK_SistemOperasi": 86,
+    "MK_JaringanKomputer": 86,
+    "MK_PemrogramanWeb": 77,
+    "MK_KonsepKA": 85,
+    "MK_PAA": 84,
+    "MK_PPB": 82,
+    "MK_TeoriGraf": 75,
+    "MK_PPL": 83,
+    "MK_KonstruksiPL": 83,
+    "MK_ArsitekturPL": 91,
+    "MK_Otomata": 82,
+    "MK_ProbStat": 90,
+    "MK_IMK": 81,
+    "MK_PBKK": 89
+   },
+   "keterangan": "Analisis dan Perancangan SI tidak punya padanan di kurikulum TI"
+  },
+  "D10": {
+   "nama": "Jordan Siregar",
+   "prodi": "RPL",
+   "angkatan": 2023,
+   "semester": 7,
+   "target_profesi": "P_BackendEngineer",
+   "riwayat_nilai": {
+    "MK_KPPL": 89,
+    "MK_DasarPemrograman": 80,
+    "MK_SistemDigital": 88,
+    "MK_OrganisasiKomputer": 88,
+    "MK_SistemBasisData": 79,
+    "MK_AljabarLinier": 87,
+    "MK_Kalkulus1": 76,
+    "MK_PTEIC": 80,
+    "MK_RekayasaKebutuhan": 78,
+    "MK_PBO": 86,
+    "MK_StrukturData": 77,
+    "MK_KomputasiNumerik": 85,
+    "MK_MatematikaDiskrit": 76,
+    "MK_SistemOperasi": 84,
+    "MK_JaringanKomputer": 84,
+    "MK_PemrogramanWeb": 75,
+    "MK_KonsepKA": 83,
+    "MK_PAA": 82,
+    "MK_PPB": 80,
+    "MK_TeoriGraf": 73,
+    "MK_PPL": 81,
+    "MK_KonstruksiPL": 81,
+    "MK_ArsitekturPL": 89,
+    "MK_Otomata": 80,
+    "MK_ProbStat": 88,
+    "MK_IMK": 79,
+    "MK_PBKK": 87,
+    "MK_KualitasPL": 78,
+    "MK_ManajemenProyekPL": 86,
+    "MK_EvolusiPL": 77,
+    "MK_Capstone": 85,
+    "MK_KerjaPraktik": 76,
+    "MK_Agama": 86,
+    "MK_Kewarganegaraan": 86,
+    "MK_BahasaInggris": 77,
+    "MK_Technopreneurship": 85,
+    "MK_SistemTerdistribusi": 80,
+    "MK_PemrogramanAntarmuka": 84,
+    "MK_BasisDataTerdistribusi": 78
+   },
+   "keterangan": "Mengambil pilihan lintas rumpun (KBJ, MCI)"
+  },
+  "D11": {
+   "nama": "Kezia Natalia",
+   "prodi": "RPL",
+   "angkatan": 2022,
+   "semester": 8,
+   "target_profesi": "P_ITProjectManager",
+   "riwayat_nilai": {
+    "MK_KPPL": 92,
+    "MK_DasarPemrograman": 83,
+    "MK_SistemDigital": 91,
+    "MK_OrganisasiKomputer": 91,
+    "MK_SistemBasisData": 82,
+    "MK_AljabarLinier": 90,
+    "MK_Kalkulus1": 79,
+    "MK_PTEIC": 83,
+    "MK_RekayasaKebutuhan": 81,
+    "MK_PBO": 89,
+    "MK_StrukturData": 80,
+    "MK_KomputasiNumerik": 88,
+    "MK_MatematikaDiskrit": 79,
+    "MK_SistemOperasi": 87,
+    "MK_JaringanKomputer": 87,
+    "MK_PemrogramanWeb": 78,
+    "MK_KonsepKA": 86,
+    "MK_PAA": 85,
+    "MK_PPB": 83,
+    "MK_TeoriGraf": 76,
+    "MK_PPL": 84,
+    "MK_KonstruksiPL": 84,
+    "MK_ArsitekturPL": 92,
+    "MK_Otomata": 83,
+    "MK_ProbStat": 91,
+    "MK_IMK": 82,
+    "MK_PBKK": 90,
+    "MK_KualitasPL": 81,
+    "MK_ManajemenProyekPL": 89,
+    "MK_EvolusiPL": 80,
+    "MK_Capstone": 88,
+    "MK_KerjaPraktik": 79,
+    "MK_Agama": 89,
+    "MK_Kewarganegaraan": 89,
+    "MK_BahasaInggris": 80,
+    "MK_Technopreneurship": 88,
+    "MK_EtikaProfesi": 77,
+    "MK_ProposalTA": 85,
+    "MK_Pancasila": 90,
+    "MK_BahasaIndonesia": 81,
+    "MK_ATTD": 79,
+    "MK_TataKelolaTI": 82,
+    "MK_SistemEnterprise": 85,
+    "MK_DesainUX": 80
+   },
+   "keterangan": "Pernah cuti 1 semester; minat manajemen proyek"
+  },
+  "D12": {
+   "nama": "Lintang Ayu",
+   "prodi": "RKA",
+   "angkatan": 2025,
+   "semester": 3,
+   "target_profesi": "P_NLPEngineer",
+   "riwayat_nilai": {
+    "MK_AljabarLinier": 90,
+    "MK_DasarPemrograman": 81,
+    "MK_MatematikaDiskrit": 89,
+    "MK_SistemOperasi": 80,
+    "MK_SistemBasisData": 88,
+    "MK_PTEIC": 83,
+    "MK_Kalkulus1": 77,
+    "MK_ProbStat": 79,
+    "MK_KonsepKA": 87,
+    "MK_StrukturData": 78,
+    "MK_JaringanKomputer": 86,
+    "MK_TeoriGraf": 77,
+    "MK_Kalkulus2": 83
+   },
+   "keterangan": "Mahasiswa RKA tahun kedua"
+  },
+  "D13": {
+   "nama": "Muhammad Rizky",
+   "prodi": "RKA",
+   "angkatan": 2024,
+   "semester": 4,
+   "target_profesi": "P_CVEngineer",
+   "riwayat_nilai": {
+    "MK_AljabarLinier": 82,
+    "MK_DasarPemrograman": 73,
+    "MK_MatematikaDiskrit": 81,
+    "MK_SistemOperasi": 72,
+    "MK_SistemBasisData": 80,
+    "MK_PTEIC": 75,
+    "MK_Kalkulus1": 69,
+    "MK_ProbStat": 71,
+    "MK_KonsepKA": 79,
+    "MK_StrukturData": 70,
+    "MK_JaringanKomputer": 78,
+    "MK_TeoriGraf": 69,
+    "MK_Kalkulus2": 75,
+    "MK_KeamananInformasi": 77,
+    "MK_PAA": 68,
+    "MK_PBO": 76,
+    "MK_PembelajaranMesin": null,
+    "MK_DataMining": 66
+   },
+   "keterangan": "Pernah cuti 1 semester; nilai Pembelajaran Mesin belum diinput"
+  },
+  "D14": {
+   "nama": "Nabila Putri",
+   "prodi": "RKA",
+   "angkatan": 2023,
+   "semester": 6,
+   "target_profesi": "P_DataScientist",
+   "riwayat_nilai": {
+    "MK_AljabarLinier": 95,
+    "MK_DasarPemrograman": 86,
+    "MK_MatematikaDiskrit": 94,
+    "MK_SistemOperasi": 85,
+    "MK_SistemBasisData": 93,
+    "MK_PTEIC": 88,
+    "MK_Kalkulus1": 82,
+    "MK_ProbStat": 84,
+    "MK_KonsepKA": 92,
+    "MK_StrukturData": 83,
+    "MK_JaringanKomputer": 91,
+    "MK_TeoriGraf": 82,
+    "MK_Kalkulus2": 88,
+    "MK_KeamananInformasi": 90,
+    "MK_PAA": 81,
+    "MK_PBO": 89,
+    "MK_PembelajaranMesin": 80,
+    "MK_DataMining": 79,
+    "MK_KPPL": 79,
+    "MK_PPL": 79,
+    "MK_GrafikaKomputer": 87,
+    "MK_IMK": 95,
+    "MK_PemrogramanWeb": 86,
+    "MK_DeepLearning": 94,
+    "MK_PCVK": 84,
+    "MK_TextMining": 85,
+    "MK_Animasi3D": 93,
+    "MK_GameCerdas": 92,
+    "MK_RealitasX": 83,
+    "MK_BigData": 85,
+    "MK_TeknikPeramalan": 83
+   },
+   "keterangan": "Pernah cuti 1 semester; 2 pilihan semester 5"
+  },
+  "D15": {
+   "nama": "Oktavian Fauzi",
+   "prodi": "RKA",
+   "angkatan": 2023,
+   "semester": 7,
+   "target_profesi": "P_XRDeveloper",
+   "riwayat_nilai": {
+    "MK_AljabarLinier": 85,
+    "MK_DasarPemrograman": 76,
+    "MK_MatematikaDiskrit": 84,
+    "MK_SistemOperasi": 75,
+    "MK_SistemBasisData": 83,
+    "MK_PTEIC": 78,
+    "MK_Kalkulus1": 72,
+    "MK_ProbStat": 74,
+    "MK_KonsepKA": 82,
+    "MK_StrukturData": 73,
+    "MK_JaringanKomputer": 81,
+    "MK_TeoriGraf": 72,
+    "MK_Kalkulus2": 78,
+    "MK_KeamananInformasi": 80,
+    "MK_PAA": 71,
+    "MK_PBO": 79,
+    "MK_PembelajaranMesin": 70,
+    "MK_DataMining": 69,
+    "MK_KPPL": 69,
+    "MK_PPL": 69,
+    "MK_GrafikaKomputer": 72,
+    "MK_IMK": 85,
+    "MK_PemrogramanWeb": 76,
+    "MK_DeepLearning": 84,
+    "MK_PCVK": 74,
+    "MK_TextMining": 75,
+    "MK_Animasi3D": 83,
+    "MK_GameCerdas": 82,
+    "MK_RealitasX": 73,
+    "MK_Capstone": 81,
+    "MK_EtikaProfesi": 70,
+    "MK_Kewarganegaraan": 82,
+    "MK_BahasaInggris": 73,
+    "MK_Technopreneurship": 81,
+    "MK_Agama": 73,
+    "MK_DesainUX": 80,
+    "MK_GameEngine": 78,
+    "MK_AnalisisMultivariat": 74
+   },
+   "keterangan": "Mengulang Grafika Komputer; 3 pilihan semester 5-6"
+  }
+ },
+ "pengambilan_ulang": [
+  {
+   "mahasiswa": "M12",
+   "mata_kuliah": "MK_StrukturData",
+   "nilai": 45
+  },
+  {
+   "mahasiswa": "D02",
+   "mata_kuliah": "MK_Kalkulus2",
+   "nilai": 48
+  },
+  {
+   "mahasiswa": "D15",
+   "mata_kuliah": "MK_GrafikaKomputer",
+   "nilai": 50
+  }
+ ]
+}
