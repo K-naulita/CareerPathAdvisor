@@ -1,4 +1,4 @@
-# career path.
+# Career Path
 
 Website peta karier untuk mahasiswa S1 Teknik Informatika ITS. Sistem menyimpulkan kecocokan profesi, kesenjangan kompetensi, kelayakan mengambil mata kuliah, dan rekomendasi mata kuliah pilihan, lengkap dengan jejak penjelasan untuk setiap kesimpulan.
 
