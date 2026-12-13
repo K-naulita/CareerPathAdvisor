@@ -22,8 +22,14 @@ Buka `index.html` di browser. Tidak perlu instalasi atau server. Butuh internet 
 ## Dasbor admin
 Pilih mahasiswa per prodi, input manual, dan 11 tab: Kecocokan profesi, Kesenjangan & rekomendasi, Kelayakan MK, Kompetensi, Rencana pilihan (CQ9), RMK relevan, Riwayat prodi (kurikulum asli RPL/RKA beserta padanannya), Semua mahasiswa (filter prodi), Uji ground truth (42 kasus uji dijalankan langsung di browser), Neo4j (sambungan langsung ke database), Aturan R1-R11. Tiap tab admin punya tombol "Lihat query Cypher (Neo4j)" berisi query CQ1-CQ9 dan aturan R1-R11 versi Cypher.
 
+## Halaman depan
+Landing page memuat profesi per RMK (8 RMK), mata kuliah pilihan, cara kerja sistem, contoh hasil, dan tombol Masuk/Daftar. Isinya diambil dari knowledge base yang sama dengan dasbor.
+
 ## Dasbor pengguna
 Profil (nama, NRP/ID, prodi, semester, target, minat) dan riwayat studi; kompetensi dihitung otomatis.
+- **Nilai huruf.** Nilai dimasukkan sebagai A, AB, B, BC, C, D, atau E (admin dan peserta). Di dalam sistem huruf disimpan sebagai angka mewakili rentang nilai ITS: A >= 86, AB 76-85, B 66-75, BC 61-65, C 56-60, D 41-55, E <= 40. Batas lulus tetap C.
+- **Impor transkrip PDF.** Tombol "Impor transkrip (PDF)" di tab Riwayat studi (peserta) dan di input manual (admin) membaca transkrip dari myITS Academics langsung di browser, tanpa diunggah. Kode mata kuliah dicocokkan dengan knowledge base (nama sebagai cadangan), nilai diisi ke tabel, dan mata kuliah di luar knowledge base dilewati serta dilaporkan. Mata kuliah yang diulang: nilai pertama jadi nilai awal, nilai terakhir jadi nilai ulang. Periksa tabel sebelum dipakai. PDF harus berupa teks (bukan hasil scan). pdf.js dimuat dari CDN cdnjs, jadi butuh internet.
+- **Kecocokan profesi.** Tab ini memberi kesimpulan apakah mahasiswa cocok dengan target profesinya dan, bila kurang, profesi yang lebih sesuai. Ambang tampilan (>= 75% cocok, 50-74% cukup cocok, < 50% kurang cocok) adalah pilihan tampilan, bukan aturan R1-R11.
 
 ## Catatan
 - Akun dan data pengguna disimpan di localStorage browser, bukan di server. Ini demo, bukan autentikasi sungguhan.
@@ -33,7 +39,7 @@ Profil (nama, NRP/ID, prodi, semester, target, minat) dan riwayat studi; kompete
 
 ## Sambungan Neo4j
 - Hanya berfungsi dari `index.html` yang dibuka di browser (file lokal atau hosting sendiri). Halaman di link claude.ai memblokir koneksi keluar.
-- Prasyarat: jalankan dulu `career_advisor_neo4j.cypher` (graf dasar) di Neo4j. Berkas itu tidak termasuk di zip ini.
+- Prasyarat: jalankan dulu `career_advisor_neo4j.cypher` (graf dasar) di Neo4j. Berkas itu ada di folder `data/`.
 - Buka dasbor admin > tab Neo4j > isi URI (bolt://localhost:7687 atau neo4j+s://...), username, kata sandi, database > Hubungkan.
 - Fitur: Cek graf dasar, Jalankan inferensi R1-R11 (menghapus dan membuat ulang relasi turunan), Bandingkan Neo4j vs mesin JS (CQ1-CQ4, CQ8, CQ9, status kelayakan per mahasiswa, dan jumlah relasi turunan), dan tombol "Jalankan di Neo4j" di tiap blok query CQ.
 - Driver neo4j-driver dimuat dari CDN jsDelivr saat tombol Hubungkan ditekan (butuh internet). Kata sandi tidak disimpan.
