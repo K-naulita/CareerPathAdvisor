@@ -1,0 +1,18 @@
+digraph A {
+  rankdir=TB; nodesep=0.35; ranksep=0.45; bgcolor="white"; newrank=true;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, color="#2b4a7a", fillcolor="#eef3fa"];
+  edge [color="#555555", fontname="Helvetica", fontsize=10];
+  ui [label="LAPISAN 1 – Antarmuka Streamlit (app.py)\nInput: riwayat mata kuliah + nilai, target profesi   |   Output: jawaban CQ1–CQ8 + jejak penjelasan", fillcolor="#fff4dc", color="#a0701a", width=7.5];
+  subgraph cluster_r { label="LAPISAN 2 – Mesin penalaran (advisor/)"; fontname="Helvetica-Bold"; fontsize=12; color="#999999"; style=rounded; margin=14;
+    t1 [label="Tahap 1\nR1–R4 (SWRL)\ndiverifikasi Pellet"];
+    t2 [label="Tahap 2–5\nR5–R10\nrule engine bertingkat"];
+    q  [label="Keluaran\nagregasi SPARQL (CQ2, CQ6)\npenjelasan dari trace (CQ7)"];
+    t1 -> t2 -> q;
+    {rank=same; t1; t2; q}
+  }
+  kb [label="LAPISAN 3 – Knowledge base: career_advisor.owl\nkelas, relasi, instance, aturan SWRL, atribut sumber S1–S5 (dibangkitkan dari kb/data.py)", fillcolor="#e8f4ea", color="#1f7a3a", width=7.5];
+  ui -> t1 [label=" fakta input"];
+  q -> ui [label=" hasil"];
+  kb -> t1 [label=" fakta dasar"];
+  {rank=min; ui} {rank=max; kb}
+}

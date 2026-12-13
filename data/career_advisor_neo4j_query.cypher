@@ -1,6 +1,6 @@
 // =============================================================================
-// Career Path Advisor Informatika ITS - Query competency question CQ1-CQ8 (Cypher)
-// JALANKAN SETELAH career_advisor_neo4j.cypher DAN career_advisor_neo4j_aturan.cypher.
+// Career Path Advisor Informatika ITS - Query competency question CQ1-CQ9 (Cypher)
+// JALANKAN SETELAH career_advisor_neo4j.cypher DAN career_advisor_neo4j_aturan.cypher (CQ9 butuh R11).
 // Jalankan satu query per kali. Ubah nilai pada baris WITH (mahasiswa 'M02', mata kuliah
 // 'MK_KeamananJaringan', profesi 'P_SecurityEngineer') untuk melihat kasus lain.
 // Fungsi padanannya di advisor/queries.py ditulis di tiap judul.
@@ -68,7 +68,8 @@ RETURN y.nama AS mata_kuliah,
 // ---- CQ5b: Alasan langsung: keadaan tiap prasyarat mata kuliah tersebut
 // padanan: cq5_kelayakan
 WITH 'M03' AS mhs, 'MK_KeamananJaringan' AS mkid
-MATCH (m:Mahasiswa {id: mhs}), (y:MataKuliah {id: mkid})-[:PRASYARAT]->(z:MataKuliah)
+MATCH (m:Mahasiswa {id: mhs}), (y:MataKuliah {id: mkid})-[pr:PRASYARAT]->(z:MataKuliah)
+WHERE pr.prodi = m.prodi
 OPTIONAL MATCH (m)-[t:MENEMPUH]->(z)
 OPTIONAL MATCH (m)-[n:ADA_DATA_NILAI]->(z)
 OPTIONAL MATCH (m)-[l:LULUS]->(z)
@@ -85,7 +86,8 @@ WITH 'M03' AS mhs, 'MK_KeamananJaringan' AS mkid
 MATCH (m:Mahasiswa {id: mhs})-[:BELUM_BOLEH_AMBIL]->(b:MataKuliah)
 WITH m, mkid, collect(b.id) AS terblokir
 MATCH path = (y:MataKuliah {id: mkid})-[:PRASYARAT*1..]->(z:MataKuliah)
-WHERE all(n IN nodes(path)[0..size(nodes(path)) - 1] WHERE n.id IN terblokir)
+WHERE all(r IN relationships(path) WHERE r.prodi = m.prodi)
+  AND all(n IN nodes(path)[0..size(nodes(path)) - 1] WHERE n.id IN terblokir)
   AND ( ((m)-[:ADA_DATA_NILAI]->(z) AND NOT (m)-[:LULUS]->(z))
      OR (NOT (m)-[:MENEMPUH]->(z) AND (m)-[:BOLEH_AMBIL]->(z)) )
 OPTIONAL MATCH (m)-[t:MENEMPUH]->(z)
@@ -120,3 +122,29 @@ MATCH (m:Mahasiswa {id: mhs})-[:MENEMPUH]->(mk:MataKuliah)
 WHERE NOT (m)-[:ADA_DATA_NILAI]->(mk)
 RETURN mk.id AS mata_kuliah_id, mk.nama AS mata_kuliah
 ORDER BY mata_kuliah_id;
+
+// ---- CQ9a: Penilaian rencana mengambil mata kuliah pilihan (R11): sangat_sesuai / cukup_sesuai / kurang_sesuai / belum_boleh
+// padanan: cq9_evaluasi_rencana
+WITH 'M12' AS mhs
+MATCH (m:Mahasiswa {id: mhs})-[:RENCANA_AMBIL]->(mk:MataKuliahPilihan)
+OPTIONAL MATCH (m)-[a:SANGAT_SESUAI]->(mk)
+OPTIONAL MATCH (m)-[b:CUKUP_SESUAI]->(mk)
+OPTIONAL MATCH (m)-[c:KURANG_SESUAI]->(mk)
+OPTIONAL MATCH (m)-[x:BELUM_BOLEH_AMBIL]->(mk)
+RETURN mk.id AS mata_kuliah_id, mk.nama AS mata_kuliah,
+       CASE WHEN a IS NOT NULL THEN 'sangat_sesuai' WHEN b IS NOT NULL THEN 'cukup_sesuai'
+            WHEN c IS NOT NULL THEN 'kurang_sesuai' WHEN x IS NOT NULL THEN 'belum_boleh'
+            ELSE 'tidak_diketahui' END AS penilaian,
+       coalesce(a.aturan, b.aturan, c.aturan, x.aturan) AS aturan
+ORDER BY mata_kuliah_id;
+
+// ---- CQ9b: Untuk rencana yang kurang_sesuai: profesi yang justru dibantu mata kuliah itu (bobot inti 2, pendukung 1)
+// padanan: cq9_evaluasi_rencana (profesi_dibantu)
+WITH 'M12' AS mhs, 'MK_GameEngine' AS mkid
+MATCH (m:Mahasiswa {id: mhs})-[:KURANG_SESUAI]->(mk:MataKuliahPilihan {id: mkid})-[:MENGAJARKAN]->(k:Kompetensi),
+      (p:Profesi)-[rel:KOMPETENSI_INTI|KOMPETENSI_PENDUKUNG]->(k)
+WHERE NOT (m)-[:TARGET_PROFESI]->(p)
+WITH p, sum(CASE type(rel) WHEN 'KOMPETENSI_INTI' THEN 2 ELSE 1 END) AS bobot
+RETURN p.id AS profesi_id, p.nama AS profesi, bobot
+ORDER BY bobot DESC, profesi_id
+LIMIT 3;

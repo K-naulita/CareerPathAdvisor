@@ -913,7 +913,7 @@
      "id_kb": "MK_TeknologiAntarJaringan",
      "kode": "EF234506",
      "nama": "Teknologi Antar Jaringan",
-     "rmk": "TJKSC",
+     "rmk": "AJK",
      "nilai": 74
     }
    ],
@@ -2254,21 +2254,21 @@
      "id_kb": "MK_TeknologiAntarJaringan",
      "kode": "EF234506",
      "nama": "Teknologi Antar Jaringan",
-     "rmk": "TJKSC",
+     "rmk": "AJK",
      "nilai": 76
     },
     {
      "id_kb": "MK_JaringanNirkabel",
      "kode": "EF234507",
      "nama": "Jaringan Nirkabel",
-     "rmk": "TJKSC",
+     "rmk": "AJK",
      "nilai": 72
     },
     {
      "id_kb": "MK_KeamananJaringan",
      "kode": "EF234606",
      "nama": "Keamanan Jaringan",
-     "rmk": "TJKSC",
+     "rmk": "AJK",
      "nilai": 70
     },
     {
