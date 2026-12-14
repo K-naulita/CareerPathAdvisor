@@ -10,9 +10,10 @@
 //
 // ISI
 //   Bagian 1  Constraint (id unik)
-//   Bagian 2  Node             : 8 RMK, 60 Kompetensi, 26 Profesi, 89 MataKuliah, 32 Mahasiswa, 1001 Pengambilan
+//   Bagian 2  Node             : 8 RMK, 60 Kompetensi, 26 Profesi, 94 MataKuliah (89 kurikulum TI + 5 khas RPL/RKA), 32 Mahasiswa, 1013 Pengambilan
 //   Bagian 3  Relasi dasar     : fakta asli knowledge base (sama dengan ontologi OWL)
 //   Bagian 4  Contoh query
+//   Bagian 5  Revisi: mata kuliah khas RPL/RKA dan atribut wajibProdi (di akhir file)
 //
 //   Relasi turunan hasil inferensi R1-R11 (MENEMPUH, LULUS, BOLEH_AMBIL, KURANG_KOMPETENSI,
 //   REKOMENDASI_MK, dst.) ada di file terpisah career_advisor_neo4j_aturan.cypher (dihitung ulang di Neo4j).
@@ -3865,3 +3866,86 @@ CREATE (a)-[:PADA_MATA_KULIAH]->(b);
 //
 // Mahasiswa per prodi:
 //   MATCH (m:Mahasiswa) RETURN m.prodi, count(*) AS jumlah ORDER BY m.prodi;
+
+// ---------------------------------------------------------------- Bagian 5: revisi Desember 2026
+// (a) Mata kuliah khas RPL/RKA yang tidak punya padanan di kurikulum TI dimodelkan sebagai MataKuliahWajib
+//     dengan atribut prodi, lengkap dengan kompetensi yang diajarkan, supaya ikut penalaran (R1-R4).
+// (b) Atribut wajibProdi = daftar prodi yang mewajibkan mata kuliah itu. Dipakai CQ2 (kompetensi dasar per prodi)
+//     dan R10/R11 (mata kuliah yang wajib di prodi mahasiswa tidak dihitung sebagai mata kuliah pilihan).
+UNWIND [
+  {id: "MK_APSI", nama: "Analisis dan Perancangan Sistem Informasi", kode: "ER234401", sks: 3, semester: 4, jenis: "wajib", prodi: "RPL", sumber: "Dokumen Kurikulum Program Studi S1 Rekayasa Perangkat Lunak ITS 2023, Tabel 8.1-8.8"},
+  {id: "MK_MetodeFormal", nama: "Metode Formal", kode: "ER234501", sks: 3, semester: 5, jenis: "wajib", prodi: "RPL", sumber: "Dokumen Kurikulum Program Studi S1 Rekayasa Perangkat Lunak ITS 2023, Tabel 8.1-8.8"},
+  {id: "MK_PengujianPL", nama: "Pengujian Perangkat Lunak", kode: "ER234502", sks: 3, semester: 5, jenis: "wajib", prodi: "RPL", sumber: "Dokumen Kurikulum Program Studi S1 Rekayasa Perangkat Lunak ITS 2023, Tabel 8.1-8.8"},
+  {id: "MK_KecerdasanKomputasional", nama: "Kecerdasan Komputasional", kode: "EA234305", sks: 4, semester: 3, jenis: "wajib", prodi: "RKA", sumber: "Dokumen Kurikulum 2023-2028 Prodi Sarjana Rekayasa Kecerdasan Artifisial (Revisi 1), Tabel 8.1-8.8"},
+  {id: "MK_VisualisasiInformasi", nama: "Visualisasi Informasi", kode: "EA234506", sks: 3, semester: 5, jenis: "wajib", prodi: "RKA", sumber: "Dokumen Kurikulum 2023-2028 Prodi Sarjana Rekayasa Kecerdasan Artifisial (Revisi 1), Tabel 8.1-8.8"}
+] AS r
+CREATE (n:MataKuliah:MataKuliahWajib)
+SET n = r;
+WITH ["Dokumen Kurikulum Program Studi S1 Rekayasa Perangkat Lunak ITS 2023, Tabel 8.1-8.8", "Dokumen Kurikulum 2023-2028 Prodi Sarjana Rekayasa Kecerdasan Artifisial (Revisi 1), Tabel 8.1-8.8"] AS src
+UNWIND [
+  ["MK_APSI", "K_RekayasaKebutuhan", 0],
+  ["MK_APSI", "K_SistemEnterprise", 0],
+  ["MK_MetodeFormal", "K_TeoriKomputasi", 0],
+  ["MK_PengujianPL", "K_PengujianPL", 0],
+  ["MK_KecerdasanKomputasional", "K_KecerdasanArtifisial", 1],
+  ["MK_KecerdasanKomputasional", "K_RisetOperasi", 1],
+  ["MK_VisualisasiInformasi", "K_AnalisisDataLanjut", 1]
+] AS p
+MATCH (a:MataKuliah {id: p[0]}), (b:Kompetensi {id: p[1]})
+CREATE (a)-[:MENGAJARKAN {sumber: src[p[2]]}]->(b);
+UNWIND [
+  {id: "E1002_D09_APSI", nilaiAkhir: 75.0, sumber: "Data riwayat studi yang dimasukkan pengguna (mahasiswa contoh/dummy)"},
+  {id: "E1003_D10_APSI", nilaiAkhir: 73.0, sumber: "Data riwayat studi yang dimasukkan pengguna (mahasiswa contoh/dummy)"},
+  {id: "E1004_D10_MetodeFormal", nilaiAkhir: 79.0, sumber: "Data riwayat studi yang dimasukkan pengguna (mahasiswa contoh/dummy)"},
+  {id: "E1005_D10_PengujianPL", nilaiAkhir: 87.0, sumber: "Data riwayat studi yang dimasukkan pengguna (mahasiswa contoh/dummy)"},
+  {id: "E1006_D11_APSI", nilaiAkhir: 76.0, sumber: "Data riwayat studi yang dimasukkan pengguna (mahasiswa contoh/dummy)"},
+  {id: "E1007_D11_MetodeFormal", nilaiAkhir: 82.0, sumber: "Data riwayat studi yang dimasukkan pengguna (mahasiswa contoh/dummy)"},
+  {id: "E1008_D11_PengujianPL", nilaiAkhir: 90.0, sumber: "Data riwayat studi yang dimasukkan pengguna (mahasiswa contoh/dummy)"},
+  {id: "E1009_D13_KecerdasanKomputasional", nilaiAkhir: 75.0, sumber: "Data riwayat studi yang dimasukkan pengguna (mahasiswa contoh/dummy)"},
+  {id: "E1010_D14_KecerdasanKomputasional", nilaiAkhir: 88.0, sumber: "Data riwayat studi yang dimasukkan pengguna (mahasiswa contoh/dummy)"},
+  {id: "E1011_D14_VisualisasiInformasi", nilaiAkhir: 91.0, sumber: "Data riwayat studi yang dimasukkan pengguna (mahasiswa contoh/dummy)"},
+  {id: "E1012_D15_KecerdasanKomputasional", nilaiAkhir: 78.0, sumber: "Data riwayat studi yang dimasukkan pengguna (mahasiswa contoh/dummy)"},
+  {id: "E1013_D15_VisualisasiInformasi", nilaiAkhir: 81.0, sumber: "Data riwayat studi yang dimasukkan pengguna (mahasiswa contoh/dummy)"}
+] AS r
+CREATE (n:Pengambilan)
+SET n = r;
+UNWIND [
+  ["E1002_D09_APSI", "D09"],
+  ["E1003_D10_APSI", "D10"],
+  ["E1004_D10_MetodeFormal", "D10"],
+  ["E1005_D10_PengujianPL", "D10"],
+  ["E1006_D11_APSI", "D11"],
+  ["E1007_D11_MetodeFormal", "D11"],
+  ["E1008_D11_PengujianPL", "D11"],
+  ["E1009_D13_KecerdasanKomputasional", "D13"],
+  ["E1010_D14_KecerdasanKomputasional", "D14"],
+  ["E1011_D14_VisualisasiInformasi", "D14"],
+  ["E1012_D15_KecerdasanKomputasional", "D15"],
+  ["E1013_D15_VisualisasiInformasi", "D15"]
+] AS p
+MATCH (a:Pengambilan {id: p[0]}), (b:Mahasiswa {id: p[1]})
+CREATE (a)-[:OLEH_MAHASISWA]->(b);
+UNWIND [
+  ["E1002_D09_APSI", "MK_APSI"],
+  ["E1003_D10_APSI", "MK_APSI"],
+  ["E1004_D10_MetodeFormal", "MK_MetodeFormal"],
+  ["E1005_D10_PengujianPL", "MK_PengujianPL"],
+  ["E1006_D11_APSI", "MK_APSI"],
+  ["E1007_D11_MetodeFormal", "MK_MetodeFormal"],
+  ["E1008_D11_PengujianPL", "MK_PengujianPL"],
+  ["E1009_D13_KecerdasanKomputasional", "MK_KecerdasanKomputasional"],
+  ["E1010_D14_KecerdasanKomputasional", "MK_KecerdasanKomputasional"],
+  ["E1011_D14_VisualisasiInformasi", "MK_VisualisasiInformasi"],
+  ["E1012_D15_KecerdasanKomputasional", "MK_KecerdasanKomputasional"],
+  ["E1013_D15_VisualisasiInformasi", "MK_VisualisasiInformasi"]
+] AS p
+MATCH (a:Pengambilan {id: p[0]}), (b:MataKuliah {id: p[1]})
+CREATE (a)-[:PADA_MATA_KULIAH]->(b);
+UNWIND [
+  ["TI", ["MK_Kalkulus1", "MK_DasarPemrograman", "MK_SistemDigital", "MK_AljabarLinier", "MK_SistemBasisData", "MK_StrukturData", "MK_SistemOperasi", "MK_OrganisasiKomputer", "MK_KomputasiNumerik", "MK_Kalkulus2", "MK_PTEIC", "MK_PemrogramanWeb", "MK_PBO", "MK_JaringanKomputer", "MK_TeoriGraf", "MK_MatematikaDiskrit", "MK_KonsepKA", "MK_KPPL", "MK_PemrogramanJaringan", "MK_ProbStat", "MK_Otomata", "MK_ManajemenBasisData", "MK_PAA", "MK_PembelajaranMesin", "MK_PPL", "MK_PBKK", "MK_KeamananInformasi", "MK_PemodelanSimulasi", "MK_GrafikaKomputer", "MK_RSBP", "MK_BahasaInggris", "MK_Technopreneurship", "MK_Agama", "MK_Kewarganegaraan", "MK_PPB", "MK_IMK", "MK_Capstone", "MK_KerjaPraktik", "MK_BahasaIndonesia", "MK_Pancasila", "MK_ATTD", "MK_EtikaProfesi", "MK_ProposalTA", "MK_TugasAkhir"]],
+  ["RPL", ["MK_APSI", "MK_ATTD", "MK_Agama", "MK_AljabarLinier", "MK_ArsitekturPL", "MK_BahasaIndonesia", "MK_BahasaInggris", "MK_Capstone", "MK_DasarPemrograman", "MK_EtikaProfesi", "MK_EvolusiPL", "MK_IMK", "MK_JaringanKomputer", "MK_KPPL", "MK_Kalkulus1", "MK_KerjaPraktik", "MK_Kewarganegaraan", "MK_KomputasiNumerik", "MK_KonsepKA", "MK_KonstruksiPL", "MK_KualitasPL", "MK_ManajemenProyekPL", "MK_MatematikaDiskrit", "MK_MetodeFormal", "MK_OrganisasiKomputer", "MK_Otomata", "MK_PAA", "MK_PBKK", "MK_PBO", "MK_PPB", "MK_PPL", "MK_PTEIC", "MK_Pancasila", "MK_PemrogramanWeb", "MK_PengujianPL", "MK_ProbStat", "MK_ProposalTA", "MK_RekayasaKebutuhan", "MK_SistemBasisData", "MK_SistemDigital", "MK_SistemOperasi", "MK_StrukturData", "MK_Technopreneurship", "MK_TeoriGraf", "MK_TugasAkhir"]],
+  ["RKA", ["MK_ATTD", "MK_Agama", "MK_AljabarLinier", "MK_Animasi3D", "MK_BahasaIndonesia", "MK_BahasaInggris", "MK_Capstone", "MK_DasarPemrograman", "MK_DataMining", "MK_DeepLearning", "MK_EtikaProfesi", "MK_GameCerdas", "MK_GrafikaKomputer", "MK_IMK", "MK_JaringanKomputer", "MK_KPPL", "MK_Kalkulus1", "MK_Kalkulus2", "MK_KeamananInformasi", "MK_KecerdasanKomputasional", "MK_KerjaPraktik", "MK_Kewarganegaraan", "MK_KonsepKA", "MK_MatematikaDiskrit", "MK_PAA", "MK_PBO", "MK_PCVK", "MK_PPL", "MK_PTEIC", "MK_Pancasila", "MK_PembelajaranMesin", "MK_PemrogramanWeb", "MK_ProbStat", "MK_ProposalTA", "MK_RealitasX", "MK_SistemBasisData", "MK_SistemOperasi", "MK_StrukturData", "MK_Technopreneurship", "MK_TeoriGraf", "MK_TextMining", "MK_TugasAkhir", "MK_VisualisasiInformasi"]]
+] AS w
+UNWIND w[1] AS mkid
+MATCH (mk:MataKuliah {id: mkid})
+SET mk.wajibProdi = CASE WHEN w[0] IN coalesce(mk.wajibProdi, []) THEN mk.wajibProdi ELSE coalesce(mk.wajibProdi, []) + w[0] END;

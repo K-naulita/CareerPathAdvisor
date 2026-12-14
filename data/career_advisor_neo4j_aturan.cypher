@@ -20,11 +20,13 @@
 //
 // Cara membaca hasil: statement terakhir menghitung relasi turunan per jenis.
 // Nilai yang diharapkan (sama dengan rule engine Python dan reasoner Pellet untuk R1-R4):
-//   MENEMPUH 998, ADA_DATA_NILAI 994, LULUS 990, MEMILIKI_KOMPETENSI 748,
-//   BELUM_BOLEH_AMBIL 334, TIDAK_DIKETAHUI 4, BOLEH_AMBIL 2510,
-//   KURANG_KOMPETENSI 98, REKOMENDASI_MK 68,
-//   SANGAT_SESUAI 4, CUKUP_SESUAI 4, KURANG_SESUAI 7   (R11, dari 16 rencana contoh di bawah)
-//   Total relasi turunan: 6.759 (6.744 dari R1-R10 + 15 dari R11).
+//   MENEMPUH 1010, ADA_DATA_NILAI 1006, LULUS 1002, MEMILIKI_KOMPETENSI 754,
+//   BELUM_BOLEH_AMBIL 334, TIDAK_DIKETAHUI 4, BOLEH_AMBIL 2670,
+//   KURANG_KOMPETENSI 96, REKOMENDASI_MK 60,
+//   SANGAT_SESUAI 3, CUKUP_SESUAI 4, KURANG_SESUAI 7   (R11, dari 16 rencana contoh di bawah; Text Mining D12 wajib di RKA)
+//   Total relasi turunan: 6950 (6936 dari R1-R10 + 14 dari R11).
+//   Revisi Desember 2026: 5 mata kuliah khas RPL/RKA ikut penalaran, dan mata kuliah yang wajib di prodi
+//   mahasiswa (atribut wajibProdi) tidak dihitung sebagai MataKuliahPilihan pada R10 dan R11.
 // =============================================================================
 
 // ---------------------------------------------------------------- Persiapan
@@ -118,8 +120,10 @@ SET r.turunan = true, r.aturan = 'R8';
 
 // ---------------------------------------------------------------- Tahap 5
 // R10: kurangKompetensi(?m,?k) ∧ mengajarkan(?mk,?k) ∧ MataKuliahPilihan(?mk) ∧ ¬menempuh(?m,?mk) ∧ bolehAmbil(?m,?mk) → rekomendasiMK(?m,?mk)
+//      MataKuliahPilihan dibaca per prodi: mata kuliah yang wajib di prodi mahasiswa (mk.wajibProdi) tidak termasuk.
 MATCH (m:Mahasiswa)-[:KURANG_KOMPETENSI]->(k:Kompetensi), (mk:MataKuliahPilihan)-[:MENGAJARKAN]->(k)
 WHERE NOT (m)-[:MENEMPUH]->(mk) AND (m)-[:BOLEH_AMBIL]->(mk)
+  AND NOT m.prodi IN coalesce(mk.wajibProdi, [])
 MERGE (m)-[r:REKOMENDASI_MK]->(mk)
 SET r.turunan = true, r.aturan = 'R10';
 
@@ -130,6 +134,7 @@ MATCH (m:Mahasiswa)-[:RENCANA_AMBIL]->(mk:MataKuliahPilihan),
       (m)-[:TARGET_PROFESI]->(:Profesi)-[:KOMPETENSI_INTI]->(k:Kompetensi),
       (m)-[:KURANG_KOMPETENSI]->(k), (mk)-[:MENGAJARKAN]->(k)
 WHERE NOT (m)-[:MENEMPUH]->(mk) AND (m)-[:BOLEH_AMBIL]->(mk)
+  AND NOT m.prodi IN coalesce(mk.wajibProdi, [])
 MERGE (m)-[r:SANGAT_SESUAI]->(mk)
 SET r.turunan = true, r.aturan = 'R11a';
 
@@ -138,6 +143,7 @@ MATCH (m:Mahasiswa)-[:RENCANA_AMBIL]->(mk:MataKuliahPilihan),
       (m)-[:TARGET_PROFESI]->(:Profesi)-[:KOMPETENSI_PENDUKUNG]->(k:Kompetensi),
       (m)-[:KURANG_KOMPETENSI]->(k), (mk)-[:MENGAJARKAN]->(k)
 WHERE NOT (m)-[:MENEMPUH]->(mk) AND (m)-[:BOLEH_AMBIL]->(mk) AND NOT (m)-[:SANGAT_SESUAI]->(mk)
+  AND NOT m.prodi IN coalesce(mk.wajibProdi, [])
 MERGE (m)-[r:CUKUP_SESUAI]->(mk)
 SET r.turunan = true, r.aturan = 'R11b';
 
@@ -146,6 +152,7 @@ SET r.turunan = true, r.aturan = 'R11b';
 MATCH (m:Mahasiswa)-[:RENCANA_AMBIL]->(mk:MataKuliahPilihan), (m)-[:TARGET_PROFESI]->(:Profesi)
 WHERE NOT (m)-[:MENEMPUH]->(mk) AND (m)-[:BOLEH_AMBIL]->(mk)
   AND NOT (m)-[:SANGAT_SESUAI]->(mk) AND NOT (m)-[:CUKUP_SESUAI]->(mk)
+  AND NOT m.prodi IN coalesce(mk.wajibProdi, [])
 MERGE (m)-[r:KURANG_SESUAI]->(mk)
 SET r.turunan = true, r.aturan = 'R11c';
 

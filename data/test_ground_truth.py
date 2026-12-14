@@ -31,7 +31,11 @@ MAHASISWA_UJI = {
     "U8": ("Uji rencana tanpa target", 3, None, {}),
     "U9": ("Uji rencana sudah ditempuh", 5, "P_BackendEngineer", {"MK_KomputasiKuantum": 80.0}),
     "U10": ("Uji rencana mata kuliah wajib", 3, "P_BackendEngineer", {}),
+    # revisi Desember 2026: mata kuliah sedang berjalan = menempuh tanpa nilai (None)
+    "U11": ("Uji sedang berjalan", 3, None, {"MK_DasarPemrograman": 80.0, "MK_StrukturData": None}),
 }
+# Konversi nilai huruf ITS ke angka: batas bawah rentang (dipakai impor transkrip dan input nilai huruf di web)
+HURUF = {"A": 86, "AB": 76, "B": 66, "BC": 61, "C": 56, "D": 41, "E": 0}
 RENCANA_UJI = {"U8": ["MK_BigData"], "U9": ["MK_KomputasiKuantum"], "U10": ["MK_PBO"]}
 
 # jenis: lulus | status | kurang | rek | data_kurang | kecocokan | akar | peringkat1 | tanpa_prasyarat | properti_pilihan
@@ -186,12 +190,36 @@ CASES = [
          harapan="bukan_pilihan",
          deskripsi="Rencana mata kuliah wajib tidak dinilai",
          dasar="R11 mensyaratkan MataKuliahPilihan; PBO adalah mata kuliah wajib"),
-    dict(id="T42", kelompok="Rencana pilihan (R11)", jenis="jumlah_r11", harapan=(4, 4, 7),
-         deskripsi="Jumlah penilaian dari 16 rencana contoh: 4 sangat, 4 cukup, 7 kurang sesuai (1 rencana belum boleh)",
-         dasar="Sangat: Pemrograman Antarmuka (M12), Pemrograman Kompetitif (M13), Desain UX (D03), Text Mining (D12). "
+    dict(id="T42", kelompok="Rencana pilihan (R11)", jenis="jumlah_r11", harapan=(3, 4, 7),
+         deskripsi="Jumlah penilaian dari 16 rencana contoh: 3 sangat, 4 cukup, 7 kurang sesuai (1 belum boleh, 1 wajib di prodi)",
+         dasar="Sangat: Pemrograman Antarmuka (M12), Pemrograman Kompetitif (M13), Desain UX (D03). "
+               "Text Mining (D12) wajib di RKA sehingga tidak dinilai sebagai pilihan (revisi Desember 2026). "
                "Cukup: Komputasi Awan (M11), Komputasi Kuantum (M13), Text Mining (D01), Big Data (M04). "
                "Kurang: Animasi 3D (M11, M03, M04), Game Engine (M12, D12), Game Edukasi (D01), Big Data (D03). "
                "Keamanan Jaringan (M03) belum boleh"),
+    # ---- revisi Desember 2026 (butuh perubahan engine Python yang sama dengan web; lihat CATATAN_REVISI.md)
+    dict(id="T43", kelompok="Lintas prodi", jenis="rencana", mhs="D12", mk="MK_TextMining", harapan="wajib_prodi",
+         deskripsi="Mata kuliah pilihan TI yang wajib di RKA tidak dinilai sebagai rencana pilihan",
+         dasar="Text Mining tercantum di kurikulum wajib RKA (S8) -> bukan MataKuliahPilihan bagi mahasiswa RKA"),
+    dict(id="T44", kelompok="Lintas prodi", jenis="asal", mhs="D10", mk="MK_PengujianPL", k="K_PengujianPL", harapan=True,
+         deskripsi="Mata kuliah khas RPL tanpa padanan TI ikut memberi kompetensi",
+         dasar="D10 lulus Pengujian Perangkat Lunak (87); mata kuliah itu mengajarkan pengujian PL -> R4"),
+    dict(id="T45", kelompok="Lintas prodi", jenis="bukan_rek", mhs="D13", mk="MK_DeepLearning", harapan=True,
+         deskripsi="Deep Learning tidak direkomendasikan sebagai pilihan untuk mahasiswa RKA",
+         dasar="Deep learning kurang untuk target CV Engineer, tetapi Deep Learning wajib di RKA -> R10 tidak berlaku"),
+    dict(id="T46", kelompok="Kecocokan", jenis="dasar", prodi="RKA", k="K_DeepLearning", harapan=True,
+         deskripsi="Untuk RKA, deep learning termasuk kompetensi dasar (bukan pembeda minat)",
+         dasar="Deep Learning wajib di RKA"),
+    dict(id="T47", kelompok="Kecocokan", jenis="dasar", prodi="TI", k="K_DeepLearning", harapan=False,
+         deskripsi="Untuk TI, deep learning tetap kompetensi pembeda",
+         dasar="Deep Learning adalah mata kuliah pilihan di TI"),
+    dict(id="T48", kelompok="Data kosong", jenis="status", mhs="U11", mk="MK_PAA", harapan="tidak_diketahui",
+         deskripsi="Prasyarat yang sedang berjalan menghasilkan tidak diketahui, bukan tidak terpenuhi",
+         dasar="Struktur Data sedang ditempuh (menempuh, nilai belum ada) -> R7"),
+    dict(id="T49", kelompok="Batas lulus", jenis="huruf", huruf="C", harapan=True,
+         deskripsi="Nilai huruf C dihitung 56 sehingga lulus", dasar="C = 56-60; batas bawah 56 >= 56 -> R3"),
+    dict(id="T50", kelompok="Batas lulus", jenis="huruf", huruf="D", harapan=False,
+         deskripsi="Nilai huruf D tidak lulus", dasar="D = 41-55; 41 < 56"),
     dict(id="T25", kelompok="Properti", jenis="properti_pilihan", harapan=True,
          deskripsi="Semua rekomendasi adalah mata kuliah pilihan yang belum ditempuh",
          dasar="R10 mensyaratkan MataKuliahPilihan dan ¬menempuh"),
@@ -227,6 +255,15 @@ def py_actual(adv, c):
         return adv.cq9_evaluasi_rencana(c["mhs"], c["mk"])["profesi_dibantu"][0][0]
     if j == "jumlah_r11":
         return tuple(len(e.derived(x)) for x in ("sangatSesuai", "cukupSesuai", "kurangSesuai"))
+    if j == "asal":
+        return (e.has("lulus", c["mhs"], c["mk"]) and c["k"] in adv.kb.mata_kuliah[c["mk"]]["mengajarkan"]
+                and e.has("memilikiKompetensi", c["mhs"], c["k"]))
+    if j == "bukan_rek":
+        return not e.has("rekomendasiMK", c["mhs"], c["mk"])
+    if j == "dasar":
+        return c["k"] in adv.kompetensi_dasar(c["prodi"])
+    if j == "huruf":
+        return HURUF[c["huruf"]] >= 56
     if j == "properti_pilihan":
         return all(adv.kb.mata_kuliah[f[2]]["jenis"] == "pilihan" and not e.has("menempuh", f[1], f[2])
                    for f in e.derived("rekomendasiMK"))

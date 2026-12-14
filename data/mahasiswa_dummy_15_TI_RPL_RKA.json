@@ -1,5 +1,5 @@
 {
- "keterangan": "15 mahasiswa dummy (fiktif) dari S1 Teknik Informatika (TI), S1 Rekayasa Perangkat Lunak (RPL), dan S1 Rekayasa Kecerdasan Artifisial (RKA) ITS. Kondisi per Semester Gasal 2026/2027; riwayat berisi semester yang sudah selesai. Semester genap = pernah cuti 1 semester; semester 9 = melewati masa studi normal. Nilai null = mata kuliah sudah ditempuh tetapi nilai belum diinput. padanan_kb = id mata kuliah setara di knowledge base (kurikulum TI); kosong = tidak ada padanan.",
+ "keterangan": "15 mahasiswa dummy (fiktif) dari S1 Teknik Informatika (TI), S1 Rekayasa Perangkat Lunak (RPL), dan S1 Rekayasa Kecerdasan Artifisial (RKA) ITS. Kondisi per Semester Gasal 2026/2027; riwayat berisi semester yang sudah selesai. Semester genap = pernah cuti 1 semester; semester 9 = melewati masa studi normal. Nilai null = mata kuliah sudah ditempuh tetapi nilai belum diinput. padanan_kb = id mata kuliah setara di knowledge base (kurikulum TI); kosong = tidak ada padanan. Revisi Desember 2026: mata kuliah khas prodi tanpa padanan TI kini punya id sendiri di knowledge base (khas_prodi = true) sehingga ikut penalaran.",
  "sumber_kurikulum": {
   "TI": "Module Handbook Bachelor of Informatics Program ITS (Kurikulum 2023-2028)",
   "RPL": "Dokumen Kurikulum Program Studi S1 Rekayasa Perangkat Lunak ITS 2023, Tabel 8.1-8.8",
@@ -2622,7 +2622,10 @@
      "nama": "Analisis dan Perancangan Sistem Informasi",
      "sks": 3,
      "nilai": 75,
-     "padanan_kb": []
+     "padanan_kb": [
+      "MK_APSI"
+     ],
+     "khas_prodi": true
     },
     {
      "semester": 4,
@@ -2895,7 +2898,10 @@
      "nama": "Analisis dan Perancangan Sistem Informasi",
      "sks": 3,
      "nilai": 73,
-     "padanan_kb": []
+     "padanan_kb": [
+      "MK_APSI"
+     ],
+     "khas_prodi": true
     },
     {
      "semester": 4,
@@ -2963,7 +2969,10 @@
      "nama": "Metode Formal",
      "sks": 3,
      "nilai": 79,
-     "padanan_kb": []
+     "padanan_kb": [
+      "MK_MetodeFormal"
+     ],
+     "khas_prodi": true
     },
     {
      "semester": 5,
@@ -2971,7 +2980,10 @@
      "nama": "Pengujian Perangkat Lunak",
      "sks": 3,
      "nilai": 87,
-     "padanan_kb": []
+     "padanan_kb": [
+      "MK_PengujianPL"
+     ],
+     "khas_prodi": true
     },
     {
      "semester": 5,
@@ -3296,7 +3308,10 @@
      "nama": "Analisis dan Perancangan Sistem Informasi",
      "sks": 3,
      "nilai": 76,
-     "padanan_kb": []
+     "padanan_kb": [
+      "MK_APSI"
+     ],
+     "khas_prodi": true
     },
     {
      "semester": 4,
@@ -3364,7 +3379,10 @@
      "nama": "Metode Formal",
      "sks": 3,
      "nilai": 82,
-     "padanan_kb": []
+     "padanan_kb": [
+      "MK_MetodeFormal"
+     ],
+     "khas_prodi": true
     },
     {
      "semester": 5,
@@ -3372,7 +3390,10 @@
      "nama": "Pengujian Perangkat Lunak",
      "sks": 3,
      "nilai": 90,
-     "padanan_kb": []
+     "padanan_kb": [
+      "MK_PengujianPL"
+     ],
+     "khas_prodi": true
     },
     {
      "semester": 5,
@@ -3868,7 +3889,10 @@
      "nama": "Kecerdasan Komputasional",
      "sks": 4,
      "nilai": 75,
-     "padanan_kb": []
+     "padanan_kb": [
+      "MK_KecerdasanKomputasional"
+     ],
+     "khas_prodi": true
     },
     {
      "semester": 3,
@@ -4069,7 +4093,10 @@
      "nama": "Kecerdasan Komputasional",
      "sks": 4,
      "nilai": 88,
-     "padanan_kb": []
+     "padanan_kb": [
+      "MK_KecerdasanKomputasional"
+     ],
+     "khas_prodi": true
     },
     {
      "semester": 3,
@@ -4198,7 +4225,10 @@
      "nama": "Visualisasi Informasi",
      "sks": 3,
      "nilai": 91,
-     "padanan_kb": []
+     "padanan_kb": [
+      "MK_VisualisasiInformasi"
+     ],
+     "khas_prodi": true
     }
    ],
    "mata_kuliah_pilihan": [
@@ -4404,7 +4434,10 @@
      "nama": "Kecerdasan Komputasional",
      "sks": 4,
      "nilai": 78,
-     "padanan_kb": []
+     "padanan_kb": [
+      "MK_KecerdasanKomputasional"
+     ],
+     "khas_prodi": true
     },
     {
      "semester": 3,
@@ -4533,7 +4566,10 @@
      "nama": "Visualisasi Informasi",
      "sks": 3,
      "nilai": 81,
-     "padanan_kb": []
+     "padanan_kb": [
+      "MK_VisualisasiInformasi"
+     ],
+     "khas_prodi": true
     },
     {
      "semester": 6,

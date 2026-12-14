@@ -15,12 +15,12 @@ OPTIONAL MATCH (m)-[:LULUS]->(mk:MataKuliah)-[:MENGAJARKAN]->(k)
 RETURN k.id AS kompetensi_id, k.nama AS kompetensi, collect(DISTINCT mk.id) AS dari_mata_kuliah
 ORDER BY kompetensi_id;
 
-// ---- CQ2: Kecocokan profesi: keseluruhan dan spesifik (kompetensi pembeda, tidak diberikan mata kuliah wajib). Bobot inti 2, pendukung 1
+// ---- CQ2: Kecocokan profesi: keseluruhan dan spesifik (kompetensi pembeda, tidak diberikan mata kuliah wajib di prodi mahasiswa). Bobot inti 2, pendukung 1
 // padanan: cq2_kecocokan (SPARQL)
 WITH 'M01' AS mhs
 MATCH (m:Mahasiswa {id: mhs}), (p:Profesi)-[rel:KOMPETENSI_INTI|KOMPETENSI_PENDUKUNG]->(k:Kompetensi)
 OPTIONAL MATCH (m)-[h:MEMILIKI_KOMPETENSI]->(k)
-OPTIONAL MATCH (w:MataKuliahWajib)-[:MENGAJARKAN]->(k)
+OPTIONAL MATCH (w:MataKuliah)-[:MENGAJARKAN]->(k) WHERE m.prodi IN coalesce(w.wajibProdi, [])
 WITH p, k, CASE type(rel) WHEN 'KOMPETENSI_INTI' THEN 2 ELSE 1 END AS bobot,
      h IS NOT NULL AS punya, count(w) > 0 AS dasar
 WITH p, sum(bobot) AS total,
@@ -132,7 +132,8 @@ OPTIONAL MATCH (m)-[b:CUKUP_SESUAI]->(mk)
 OPTIONAL MATCH (m)-[c:KURANG_SESUAI]->(mk)
 OPTIONAL MATCH (m)-[x:BELUM_BOLEH_AMBIL]->(mk)
 RETURN mk.id AS mata_kuliah_id, mk.nama AS mata_kuliah,
-       CASE WHEN a IS NOT NULL THEN 'sangat_sesuai' WHEN b IS NOT NULL THEN 'cukup_sesuai'
+       CASE WHEN m.prodi IN coalesce(mk.wajibProdi, []) THEN 'wajib_prodi'
+            WHEN a IS NOT NULL THEN 'sangat_sesuai' WHEN b IS NOT NULL THEN 'cukup_sesuai'
             WHEN c IS NOT NULL THEN 'kurang_sesuai' WHEN x IS NOT NULL THEN 'belum_boleh'
             ELSE 'tidak_diketahui' END AS penilaian,
        coalesce(a.aturan, b.aturan, c.aturan, x.aturan) AS aturan
