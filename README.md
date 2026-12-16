@@ -1,5 +1,6 @@
 # career path
 
+**Live Demo :** https://careerpathadvisor.naulita.workers.dev/
 Website Career Path Advisor Informatika ITS (desktop) dengan palet Raspberry Rose #F2619C, Soft Lilac #E7BEF8, Blueberry Milk #93ABD9, dan Lemon Cream #EDE986. Tersedia tema terang dan gelap: tombol bulat kecil di pojok kanan atas navbar (pilihan disimpan di browser; bila belum pernah dipilih, mengikuti pengaturan sistem). Logo career path dan logo delapan laboratorium sudah tertanam di `index.html`, termasuk favicon.
 
 ## Cara membuka
@@ -26,12 +27,6 @@ Pilih mahasiswa per prodi, input manual (dengan pilihan prodi), dan 11 tab: Keco
 ## Dasbor pengguna
 Profil (nama, NRP/ID, prodi, semester, target, minat) dan riwayat studi; kompetensi dihitung otomatis. Daftar mata kuliah mengikuti prodi yang dipilih. Nilai huruf dihitung sebagai batas bawah rentangnya (A 86, AB 76, B 66, BC 61, C 56, D 41, E 0). Mata kuliah berstatus "Sedang berjalan" diperlakukan sebagai ditempuh tanpa nilai, jadi mata kuliah lanjutannya berstatus "tidak diketahui" (R7), bukan "tidak terpenuhi".
 
-## Catatan
-- Akun dan data pengguna disimpan di localStorage browser, bukan di server. Ini demo, bukan autentikasi sungguhan.
-- Aturan R1-R11 ditulis ulang di JavaScript dari proyek career-path-advisor dan sudah dicocokkan dengan mesin Python untuk 32 mahasiswa.
-- Mata kuliah RPL/RKA tanpa padanan di kurikulum TI dimodelkan sebagai mata kuliah khas prodi dan ikut penalaran.
-- Kecocokan profesi menampilkan dua ukuran: kesiapan (kecocokan keseluruhan) dan arah minat (kecocokan spesifik, peringkat). Bila semua kompetensi masih dari mata kuliah wajib, sistem tidak menyarankan profesi lain.
-- Status "tidak terpenuhi" diberi keterangan: "perlu mengulang prasyarat" (ada prasyarat tidak lulus) atau "prasyarat belum ditempuh".
 
 ## Sambungan Neo4j
 - Hanya berfungsi dari `index.html` yang dibuka di browser (file lokal atau hosting sendiri). Halaman di link claude.ai memblokir koneksi keluar.
@@ -43,5 +38,3 @@ Profil (nama, NRP/ID, prodi, semester, target, minat) dan riwayat studi; kompete
 
 - Setelah pembaruan prasyarat per prodi, muat ulang graf di Neo4j (database kosong): jalankan `data/career_advisor_neo4j.cypher`, lalu `data/career_advisor_neo4j_aturan.cypher` (atau tombol inferensi di tab Neo4j). File inferensi statis lama sudah dibuang. Hasil yang diharapkan (revisi Desember 2026): MENEMPUH 1010, ADA_DATA_NILAI 1006, LULUS 1002, MEMILIKI_KOMPETENSI 754, BELUM_BOLEH_AMBIL 334, TIDAK_DIKETAHUI 4, BOLEH_AMBIL 2670, KURANG_KOMPETENSI 96, REKOMENDASI_MK 60, SANGAT_SESUAI 3, CUKUP_SESUAI 4, KURANG_SESUAI 7 (total relasi turunan 6.950). Graf dasar sekarang punya Bagian 5 (5 mata kuliah khas prodi + atribut wajibProdi), jadi muat ulang di database kosong. File aturan sekarang juga memuat relasi masukan RENCANA_AMBIL; jalankan ulang bila sebelumnya sudah memuat versi lama.
 
-## Revisi Desember 2026
-Ringkasan perubahan dan hal yang perlu disamakan di proyek Python serta laporan ada di `CATATAN_REVISI.md`.
