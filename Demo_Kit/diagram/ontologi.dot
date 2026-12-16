@@ -1,0 +1,20 @@
+digraph G {
+  rankdir=LR; nodesep=0.45; ranksep=0.9; bgcolor="white";
+  node [shape=box, style="rounded,filled", fillcolor="#eef3fa", color="#2b4a7a", fontname="Helvetica", fontsize=12];
+  edge [fontname="Helvetica", fontsize=10, color="#555555"];
+  Pengambilan [fillcolor="#fff4dc", color="#a0701a"];
+  Mahasiswa; MataKuliah; Kompetensi; Profesi; RMK;
+  MKW [label="MataKuliahWajib", fillcolor="#f4f4f4", color="#777777"];
+  MKP [label="MataKuliahPilihan", fillcolor="#f4f4f4", color="#777777"];
+  Pengambilan -> Mahasiswa [label="olehMahasiswa"];
+  Pengambilan -> MataKuliah [label="padaMataKuliah\n(+ nilaiAkhir)"];
+  Mahasiswa -> Profesi [label="targetProfesi"];
+  MataKuliah -> Kompetensi [label="mengajarkan"];
+  Profesi -> Kompetensi [label="kompetensiInti /\nkompetensiPendukung\n(⊑ membutuhkan)", dir=forward];
+  MataKuliah -> MataKuliah [label="prasyarat"];
+  MKP -> RMK [label="bagianDariRMK"];
+  MKW -> MataKuliah [label="subClassOf", style=dashed, arrowhead=onormal];
+  MKP -> MataKuliah [label="subClassOf", style=dashed, arrowhead=onormal];
+  Mahasiswa -> MataKuliah [label="menempuh, adaDataNilai, lulus\n(turunan R1–R3)", color="#1f7a3a", fontcolor="#1f7a3a", style=bold];
+  Mahasiswa -> Kompetensi [label="memilikiKompetensi (R4)\nkurangKompetensi (R9)", color="#1f7a3a", fontcolor="#1f7a3a", style=bold];
+}
