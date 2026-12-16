@@ -1,6 +1,8 @@
-# career path
+# Career Path
 
-**Live Demo :** https://careerpathadvisor.naulita.workers.dev/
+### **Live Demo :** https://careerpathadvisor.naulita.workers.dev/  
+
+
 Website Career Path Advisor Informatika ITS (desktop) dengan palet Raspberry Rose #F2619C, Soft Lilac #E7BEF8, Blueberry Milk #93ABD9, dan Lemon Cream #EDE986. Tersedia tema terang dan gelap: tombol bulat kecil di pojok kanan atas navbar (pilihan disimpan di browser; bila belum pernah dipilih, mengikuti pengaturan sistem). Logo career path dan logo delapan laboratorium sudah tertanam di `index.html`, termasuk favicon.
 
 ## Cara membuka
